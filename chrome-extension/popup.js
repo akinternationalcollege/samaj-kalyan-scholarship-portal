@@ -87,7 +87,17 @@ document.addEventListener('DOMContentLoaded', () => {
         }, () => refreshGitHubState());
     });
 
-    document.getElementById('btnSaveCfSecret').addEventListener('click', () => {
+    async function ensureWorkerPermission() {
+        try {
+            if (chrome.permissions && chrome.permissions.request) {
+                await chrome.permissions.request({
+                    origins: ['https://priority-siren-relay.ak-college-alerts.workers.dev/*']
+                });
+            }
+        } catch (_e) {}
+    }
+
+    document.getElementById('btnSaveCfSecret').addEventListener('click', async () => {
         const adminSecret = document.getElementById('inpCfSecret').value.trim();
         const msgEl = document.getElementById('cfSaveMsg');
         if (!adminSecret) {
@@ -98,6 +108,7 @@ document.addEventListener('DOMContentLoaded', () => {
         msgEl.style.color = '#38bdf8';
         msgEl.innerText = 'Verifying Admin Secret with Cloudflare...';
 
+        await ensureWorkerPermission();
         chrome.runtime.sendMessage({ action: 'SAVE_CF_CONFIG', adminSecret, autoSync: true }, (resp) => {
             if (resp && resp.ok) {
                 document.getElementById('inpCfSecret').value = '';
@@ -120,7 +131,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    function triggerFullPublishNow() {
+    async function triggerFullPublishNow() {
         const statusEl = document.getElementById('ghStatusText');
         const cfStatusEl = document.getElementById('cfStatusText');
         statusEl.style.color = '#38bdf8';
@@ -129,6 +140,7 @@ document.addEventListener('DOMContentLoaded', () => {
             cfStatusEl.style.color = '#38bdf8';
             cfStatusEl.innerText = 'Syncing to Android App database...';
         }
+        await ensureWorkerPermission();
 
         sendTabCommand('publishNow', (tabResp) => {
             if (tabResp) {
@@ -145,8 +157,24 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    async function triggerCfOnlySyncNow() {
+        const cfStatusEl = document.getElementById('cfStatusText');
+        if (cfStatusEl) {
+            cfStatusEl.style.color = '#38bdf8';
+            cfStatusEl.innerText = 'Syncing latest records to Android App...';
+        }
+        await ensureWorkerPermission();
+        chrome.runtime.sendMessage({ action: 'SYNC_CF_ONLY' }, (resp) => {
+            if (cfStatusEl && resp && !resp.ok && resp.error) {
+                cfStatusEl.style.color = '#f87171';
+                cfStatusEl.innerText = resp.error;
+            }
+            refreshGitHubState();
+        });
+    }
+
     document.getElementById('btnPublishNow').addEventListener('click', triggerFullPublishNow);
-    document.getElementById('btnSyncCfNow').addEventListener('click', triggerFullPublishNow);
+    document.getElementById('btnSyncCfNow').addEventListener('click', triggerCfOnlySyncNow);
 
     document.getElementById('btnSaveToken').addEventListener('click', () => {
         const token = document.getElementById('inpGhToken').value.trim();

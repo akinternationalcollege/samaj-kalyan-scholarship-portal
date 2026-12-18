@@ -328,11 +328,64 @@ async function saveCloudflareStatus(statusObj) {
     await chrome.storage.local.set({ [STORAGE_CF_STATUS]: statusObj });
 }
 
+async function hasOriginPermission(originUrl) {
+    try {
+        if (typeof chrome !== 'undefined' && chrome.permissions && typeof chrome.permissions.contains === 'function') {
+            const u = new URL(originUrl);
+            return await chrome.permissions.contains({ origins: [`${u.origin}/*`] });
+        }
+    } catch (_e) {}
+    return true;
+}
+
+function buildCloudflareStudentsPayload(records) {
+    return (Array.isArray(records) ? records : []).map((s) => ({
+        id: s.id,
+        sr_no: s.sr_no,
+        academic_year: s.academic_year,
+        submit_date: s.submit_date,
+        student_name: s.student_name,
+        father_name: s.father_name,
+        mother_name: s.mother_name,
+        dob: s.dob,
+        mobile_number: s.mobile_number,
+        email: s.email,
+        application_id: s.application_id,
+        year_of_study: s.year_of_study,
+        course: s.course,
+        caste_category: s.caste_category,
+        scheme_name: s.scheme_name,
+        current_status: s.current_status,
+        attendance_count: s.attendance_count,
+        pending_days: s.pending_days,
+        objection_details: s.objection_details,
+        bank_name: s.bank_name,
+        bank_acc: s.bank_acc,
+        ifsc: s.ifsc,
+        jan_aadhar: s.jan_aadhar,
+        aadhaar: s.aadhaar,
+        district: s.district,
+        tehsil: s.tehsil,
+        admission_date: s.admission_date,
+        fee_amount: s.fee_amount,
+        fee_receipt_amount: s.fee_receipt_amount,
+        audit_trail: Array.isArray(s.audit_trail) ? s.audit_trail.slice(0, 25) : [],
+        institute: s.institute
+    }));
+}
+
 async function syncDatasetToCloudflare(cfCfg, records, payloadHash) {
     const baseUrl = String(cfCfg.workerUrl || DEFAULT_CF_CONFIG.workerUrl).replace(/\/+$/, '');
     const secret = String(cfCfg.adminSecret || '').trim();
     if (!secret) {
         return { ok: false, needsSecret: true, error: 'Admin Secret not configured' };
+    }
+
+    const permGranted = await hasOriginPermission(baseUrl);
+    if (!permGranted) {
+        const permErr = 'Extension host permission missing for Cloudflare — Remove & Load unpacked in chrome://extensions (or click Sync in Extension popup).';
+        await saveCloudflareStatus({ state: 'error', count: records.length, timestamp: Date.now(), message: permErr });
+        return { ok: false, needsPermission: true, error: permErr };
     }
 
     await saveCloudflareStatus({
@@ -342,15 +395,49 @@ async function syncDatasetToCloudflare(cfCfg, records, payloadHash) {
         timestamp: Date.now()
     });
 
+    const payloadBody = JSON.stringify({ students: buildCloudflareStudentsPayload(records) });
+
     try {
-        const resp = await fetch(`${baseUrl}/api/admin/students/sync`, {
-            method: 'POST',
-            headers: {
-                'Content-Type': 'application/json',
-                'X-Admin-Secret': secret
-            },
-            body: JSON.stringify({ students: records })
-        });
+        let resp = null;
+        let lastNetErr = null;
+        for (let attempt = 0; attempt < 3; attempt++) {
+            try {
+                resp = await fetch(`${baseUrl}/api/admin/students/sync`, {
+                    method: 'POST',
+                    cache: 'no-store',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'X-Admin-Secret': secret
+                    },
+                    body: payloadBody
+                });
+                lastNetErr = null;
+                break;
+            } catch (netErr) {
+                lastNetErr = netErr;
+                if (attempt < 2) {
+                    await sleepMs(1000 * (attempt + 1));
+                }
+            }
+        }
+
+        if (lastNetErr || !resp) {
+            let diag = (lastNetErr && lastNetErr.message) ? lastNetErr.message : 'Failed to fetch';
+            if (/failed to fetch|networkerror/i.test(diag)) {
+                try {
+                    const h = await fetch(`${baseUrl}/api/health`, { cache: 'no-store' });
+                    if (h.ok) {
+                        diag = 'CORS/Permission block on POST — click Remove & Load unpacked in chrome://extensions';
+                    } else {
+                        diag = `Cloudflare server HTTP ${h.status}`;
+                    }
+                } catch (_e) {
+                    diag = 'Network/ISP blocked workers.dev from Chrome';
+                }
+            }
+            throw new Error(diag);
+        }
+
         const bodyText = await resp.text();
         let parsed = null;
         try {
@@ -838,13 +925,47 @@ if (typeof chrome !== 'undefined' && chrome.runtime && chrome.runtime.onMessage)
                     });
                 }
                 const { cfg } = await getConfig();
-                if (cfg.token) {
-                    const remoteRecords = await fetchRemoteDatasetJson(cfg);
-                    if (Array.isArray(remoteRecords) && remoteRecords.length > 0) {
-                        return handlePublishRequest(remoteRecords, false, { replaceMode: 'replace_all' });
-                    }
+                const remoteRecords = cfg.token ? await fetchRemoteDatasetJson(cfg) : await fetchPublicDatasetJson(cfg);
+                if (Array.isArray(remoteRecords) && remoteRecords.length > 0) {
+                    return handlePublishRequest(remoteRecords, false, { replaceMode: 'replace_all' });
                 }
                 return { ok: false, error: 'No completed scan snapshot cached yet.' };
+            })()
+                .then(res => sendResponse(res))
+                .catch(err => sendResponse({ ok: false, error: err.message }));
+            return true;
+        }
+
+        if (msg.action === 'SYNC_CF_ONLY') {
+            if (sender.tab) {
+                sendResponse({ ok: false, error: 'Forbidden from tab context' });
+                return false;
+            }
+            (async () => {
+                const [{ cfg }, { cfCfg }, res] = await Promise.all([
+                    getConfig(),
+                    getCloudflareConfig(),
+                    chrome.storage.local.get([STORAGE_LAST_SNAPSHOT])
+                ]);
+                if (!cfCfg.adminSecret) {
+                    return { ok: false, error: 'Paste Control Panel Admin Secret first.' };
+                }
+                const snap = res[STORAGE_LAST_SNAPSHOT];
+                let records = null;
+                if (snap && Array.isArray(snap.records) && snap.records.length > 0) {
+                    records = snap.records;
+                    if (snap.replaceMode === 'replace_sessions' && Array.isArray(snap.scannedSessions) && snap.scannedSessions.length > 0) {
+                        const existingRemote = cfg.token ? await fetchRemoteDatasetJson(cfg) : await fetchPublicDatasetJson(cfg);
+                        records = mergeRecordsForSessions(existingRemote, records, snap.scannedSessions);
+                    }
+                } else {
+                    records = cfg.token ? await fetchRemoteDatasetJson(cfg) : await fetchPublicDatasetJson(cfg);
+                }
+                if (!Array.isArray(records) || records.length === 0) {
+                    return { ok: false, error: 'No student records available to sync yet.' };
+                }
+                const files = buildPortalFiles(records);
+                return syncDatasetToCloudflare(cfCfg, records, files.payloadHash);
             })()
                 .then(res => sendResponse(res))
                 .catch(err => sendResponse({ ok: false, error: err.message }));
