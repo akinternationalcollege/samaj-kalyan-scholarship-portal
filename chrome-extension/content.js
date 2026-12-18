@@ -1656,20 +1656,22 @@ async function triggerGitHubPublish(auto = false) {
         if (res.skippedDisabled) {
             setGithubHudStatus('GitHub Auto-Publish paused (click 🚀 GitHub to push)', '#94a3b8');
         } else {
+            const cfTag = res.cfOk ? ' + Android App' : '';
             const msg = res.replaceMode === 'replace_sessions' && res.scannedSessions?.length
-                ? `✅ Updated ${res.scannedSessions.join(',')} (${res.scannedCount} rows • ${res.count} total)`
-                : `✅ Website Updated! ${res.count} records pushed (${(res.commitSha || '').slice(0, 7)})`;
+                ? `✅ Updated ${res.scannedSessions.join(',')}${cfTag} (${res.scannedCount} rows • ${res.count} total)`
+                : `✅ Website${cfTag} Updated! ${res.count} records (${(res.commitSha || '').slice(0, 7)})`;
             setGithubHudStatus(msg, '#34d399');
-            setHudStatus(`🌐 Website synced! (${res.count} total records)`);
-            addLog(`GitHub commit ${(res.commitSha || '').slice(0, 7)} succeeded!`);
+            setHudStatus(`🌐 Synced${cfTag}! (${res.count} total records)`);
+            addLog(`Sync succeeded!${res.commitSha ? ' GitHub commit ' + res.commitSha.slice(0, 7) + '.' : ''}${res.cfOk ? ' Android App updated.' : ''}`);
         }
     } else if (res && res.needsToken) {
         setGithubHudStatus('⚠️ Click Extension Icon -> Save GitHub Token once!', '#f59e0b');
         addLog('GitHub token missing: saved snapshot in extension storage.');
     } else {
         const errText = (res && res.error) ? res.error : 'GitHub push failed';
-        setGithubHudStatus(`❌ GitHub Error: ${errText.slice(0, 48)}`, '#f87171');
-        addLog(`GitHub publish error: ${errText}`);
+        const prefix = (res && res.cfOk) ? '📱 App synced • ❌ ' : '❌ ';
+        setGithubHudStatus(`${prefix}${errText.slice(0, 54)}`, '#f87171');
+        addLog(`Publish error: ${errText}`);
     }
     return res;
 }

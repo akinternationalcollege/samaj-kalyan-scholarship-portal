@@ -386,6 +386,38 @@ async function syncDatasetToCloudflare(cfCfg, records, payloadHash) {
     }
 }
 
+async function verifyGitHubWriteAccess(owner, repo, token) {
+    const baseApi = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}`;
+    const repoInfo = await githubFetch(baseApi, token);
+    if (repoInfo.permissions && repoInfo.permissions.push === false) {
+        throw new Error(`Token does not have push/write permission on ${owner}/${repo}.`);
+    }
+    try {
+        await githubFetch(`${baseApi}/git/blobs`, token, {
+            method: 'POST',
+            body: JSON.stringify({ content: 'IA==', encoding: 'base64' })
+        });
+    } catch (err) {
+        if (err.status === 403) {
+            throw new Error(
+                `Token is missing "Contents: Read and write" permission on ${owner}/${repo}. Edit your token on GitHub -> Repository permissions -> set Contents = Read and write.`
+            );
+        }
+        throw err;
+    }
+}
+
+async function fetchPublicDatasetJson(cfg) {
+    const rawUrl = `https://raw.githubusercontent.com/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/${encodeURIComponent(cfg.branch)}/scholarship_data.json?t=${Date.now()}`;
+    const resp = await fetch(rawUrl);
+    if (resp.status === 404) return [];
+    if (!resp.ok) {
+        throw new Error(`Public fetch HTTP ${resp.status}`);
+    }
+    const parsed = await resp.json();
+    return Array.isArray(parsed) ? parsed : [];
+}
+
 async function fetchRemoteDatasetJson(cfg) {
     const baseApi = `https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}`;
     try {
@@ -403,6 +435,11 @@ async function fetchRemoteDatasetJson(cfg) {
         }
     } catch (err) {
         if (err.status === 404) return [];
+        if (err.status === 401 || err.status === 403) {
+            try {
+                return await fetchPublicDatasetJson(cfg);
+            } catch (_pubErr) {}
+        }
         throw err;
     }
     return [];
@@ -507,10 +544,12 @@ async function handlePublishRequest(rawRecords, autoTrigger, options = {}) {
         let finalRecords = scannedNormalized;
         let commitTitle = `Auto-update scholarship data (${scannedNormalized.length} records)`;
 
-        if (replaceMode === 'replace_sessions' && scannedSessions.length > 0 && cfg.token) {
+        if (replaceMode === 'replace_sessions' && scannedSessions.length > 0) {
             let existingRemote;
             try {
-                existingRemote = await fetchRemoteDatasetJson(cfg);
+                existingRemote = cfg.token
+                    ? await fetchRemoteDatasetJson(cfg)
+                    : await fetchPublicDatasetJson(cfg);
             } catch (err) {
                 const errStatus = {
                     state: 'error',
@@ -520,7 +559,7 @@ async function handlePublishRequest(rawRecords, autoTrigger, options = {}) {
                     timestamp: Date.now()
                 };
                 await savePublishStatus(errStatus);
-                return { ok: false, error: errStatus.message, count: scannedNormalized.length, websiteUrl };
+                return { ok: false, ghOk: false, cfOk: false, error: errStatus.message, count: scannedNormalized.length, websiteUrl };
             }
             finalRecords = mergeRecordsForSessions(existingRemote, scannedNormalized, scannedSessions);
             commitTitle = `Auto-update ${scannedSessions.join(',')} (${scannedNormalized.length} rows, total ${finalRecords.length})`;
@@ -607,9 +646,12 @@ async function handlePublishRequest(rawRecords, autoTrigger, options = {}) {
                             ghResult = { ok: false, error: errStatus.message };
                         }
                     } else {
+                        const friendlyMsg = err.status === 403
+                            ? `Missing 'Contents: Read and write' on ${cfg.owner}/${cfg.repo} (${err.message})`
+                            : (err.message || 'GitHub publish failed');
                         const errStatus = {
                             state: 'error',
-                            message: err.message || 'GitHub publish failed',
+                            message: friendlyMsg,
                             count: finalRecords.length,
                             websiteUrl,
                             timestamp: Date.now()
@@ -637,13 +679,19 @@ async function handlePublishRequest(rawRecords, autoTrigger, options = {}) {
             }
         }
 
-        const overallOk = (wantGitHub ? Boolean(ghResult.ok) : true) && (wantCloudflare ? Boolean(cfResult.ok) : true);
+        const ghOk = !wantGitHub || Boolean(ghResult.ok);
+        const cfOk = !wantCloudflare || Boolean(cfResult.ok);
+        const overallOk = ghOk && cfOk;
         const errors = [];
         if (wantGitHub && !ghResult.ok) errors.push(ghResult.error || 'GitHub publish failed');
         if (wantCloudflare && !cfResult.ok) errors.push('Android App: ' + (cfResult.error || 'Sync failed'));
 
         return {
-            ok: overallOk || (wantGitHub && ghResult.ok) || (wantCloudflare && cfResult.ok),
+            ok: overallOk,
+            ghOk: wantGitHub ? Boolean(ghResult.ok) : null,
+            cfOk: wantCloudflare ? Boolean(cfResult.ok) : null,
+            ghError: wantGitHub && !ghResult.ok ? (ghResult.error || 'GitHub publish failed') : undefined,
+            cfError: wantCloudflare && !cfResult.ok ? (cfResult.error || 'Sync failed') : undefined,
             error: errors.length > 0 ? errors.join(' | ') : undefined,
             count: finalRecords.length,
             scannedCount: scannedNormalized.length,
@@ -748,13 +796,7 @@ if (typeof chrome !== 'undefined' && chrome.runtime && chrome.runtime.onMessage)
                 };
 
                 if (updated.token && msg.verifyToken !== false) {
-                    const repoInfo = await githubFetch(
-                        `https://api.github.com/repos/${encodeURIComponent(updated.owner)}/${encodeURIComponent(updated.repo)}`,
-                        updated.token
-                    );
-                    if (repoInfo.permissions && repoInfo.permissions.push === false) {
-                        throw new Error('Token does not have push/write permission to this repository.');
-                    }
+                    await verifyGitHubWriteAccess(updated.owner, updated.repo, updated.token);
                 }
 
                 await chrome.storage.local.set({ [STORAGE_GH_CONFIG]: updated });
