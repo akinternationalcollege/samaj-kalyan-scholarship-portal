@@ -142,6 +142,37 @@
         </div>
     </div>
 
+    <div class="gh-panel">
+        <div class="gh-head">
+            <div class="gh-title">📱 Android App Auto-Sync</div>
+            <span id="cfBadge" class="badge badge-warn">Secret Needed</span>
+        </div>
+
+        <div id="cfStatusText" class="gh-status">Add Control Panel Admin Secret once so finished scans update AK College phones automatically.</div>
+
+        <label class="toggle-row">
+            <span>Auto-update Android App on scan finish</span>
+            <input type="checkbox" id="chkAutoCf" checked>
+        </label>
+
+        <div class="btn-row" style="margin-bottom: 4px;">
+            <button id="btnSyncCfNow" class="btn btn-blue">🔄 Sync App &amp; Website Now</button>
+            <button id="btnToggleCfSetup" class="btn btn-outline" style="flex: 0.55;">⚙ Secret</button>
+        </div>
+
+        <div id="cfSetupBox" class="setup-box hidden">
+            <div class="hint">
+                One-time setup: Paste your <strong>Control Panel Admin Secret</strong> (same key you use to unlock <strong>priority-siren-relay.ak-college-alerts.workers.dev</strong>).
+            </div>
+            <input type="password" id="inpCfSecret" class="input" placeholder="Paste Control Panel Admin Secret...">
+            <div class="btn-row" style="margin-bottom: 0;">
+                <button id="btnSaveCfSecret" class="btn btn-primary">Save &amp; Verify Secret</button>
+                <button id="btnClearCfSecret" class="btn btn-outline" style="flex: 0.45;">Clear</button>
+            </div>
+            <div id="cfSaveMsg" class="hint" style="margin-top: 5px; margin-bottom: 0;"></div>
+        </div>
+    </div>
+
     <script src="popup.js"></script>
 </body>
 </html>

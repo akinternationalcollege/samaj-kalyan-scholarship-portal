@@ -75,6 +75,79 @@ document.addEventListener('DOMContentLoaded', () => {
         }, () => refreshGitHubState());
     });
 
+    document.getElementById('btnToggleCfSetup').addEventListener('click', () => {
+        document.getElementById('cfSetupBox').classList.toggle('hidden');
+    });
+
+    document.getElementById('chkAutoCf').addEventListener('change', (e) => {
+        chrome.runtime.sendMessage({
+            action: 'SAVE_CF_CONFIG',
+            autoSync: e.target.checked,
+            verifySecret: false
+        }, () => refreshGitHubState());
+    });
+
+    document.getElementById('btnSaveCfSecret').addEventListener('click', () => {
+        const adminSecret = document.getElementById('inpCfSecret').value.trim();
+        const msgEl = document.getElementById('cfSaveMsg');
+        if (!adminSecret) {
+            msgEl.style.color = '#fbbf24';
+            msgEl.innerText = 'Please paste your Control Panel Admin Secret first.';
+            return;
+        }
+        msgEl.style.color = '#38bdf8';
+        msgEl.innerText = 'Verifying Admin Secret with Cloudflare...';
+
+        chrome.runtime.sendMessage({ action: 'SAVE_CF_CONFIG', adminSecret, autoSync: true }, (resp) => {
+            if (resp && resp.ok) {
+                document.getElementById('inpCfSecret').value = '';
+                msgEl.style.color = '#34d399';
+                msgEl.innerText = 'Connected! Finished scans will now auto-update the Android App too.';
+                refreshGitHubState();
+            } else {
+                msgEl.style.color = '#f87171';
+                msgEl.innerText = (resp && resp.error) ? resp.error : 'Verification failed.';
+            }
+        });
+    });
+
+    document.getElementById('btnClearCfSecret').addEventListener('click', () => {
+        chrome.runtime.sendMessage({ action: 'SAVE_CF_CONFIG', clearSecret: true, verifySecret: false }, () => {
+            const msgEl = document.getElementById('cfSaveMsg');
+            msgEl.style.color = '#94a3b8';
+            msgEl.innerText = 'Saved Admin Secret cleared.';
+            refreshGitHubState();
+        });
+    });
+
+    function triggerFullPublishNow() {
+        const statusEl = document.getElementById('ghStatusText');
+        const cfStatusEl = document.getElementById('cfStatusText');
+        statusEl.style.color = '#38bdf8';
+        statusEl.innerText = 'Syncing latest extracted data...';
+        if (cfStatusEl) {
+            cfStatusEl.style.color = '#38bdf8';
+            cfStatusEl.innerText = 'Syncing to Android App database...';
+        }
+
+        sendTabCommand('publishNow', (tabResp) => {
+            if (tabResp) {
+                refreshGitHubState();
+                return;
+            }
+            chrome.runtime.sendMessage({ action: 'PUBLISH_CACHED_SNAPSHOT' }, (bgResp) => {
+                if (bgResp && !bgResp.ok && bgResp.error) {
+                    statusEl.style.color = '#f87171';
+                    statusEl.innerText = bgResp.error;
+                }
+                refreshGitHubState();
+            });
+        });
+    }
+
+    document.getElementById('btnPublishNow').addEventListener('click', triggerFullPublishNow);
+    document.getElementById('btnSyncCfNow').addEventListener('click', triggerFullPublishNow);
+
     document.getElementById('btnSaveToken').addEventListener('click', () => {
         const token = document.getElementById('inpGhToken').value.trim();
         const msgEl = document.getElementById('ghSaveMsg');
@@ -107,27 +180,6 @@ document.addEventListener('DOMContentLoaded', () => {
             refreshGitHubState();
         });
     });
-
-    document.getElementById('btnPublishNow').addEventListener('click', () => {
-        const statusEl = document.getElementById('ghStatusText');
-        statusEl.style.color = '#38bdf8';
-        statusEl.innerText = 'Publishing latest extracted data to GitHub website...';
-
-        sendTabCommand('publishNow', (tabResp) => {
-            if (tabResp) {
-                refreshGitHubState();
-                return;
-            }
-            // Fallback: push last completed snapshot stored in extension local storage
-            chrome.runtime.sendMessage({ action: 'PUBLISH_CACHED_SNAPSHOT' }, (bgResp) => {
-                if (bgResp && !bgResp.ok && bgResp.error) {
-                    statusEl.style.color = '#f87171';
-                    statusEl.innerText = bgResp.error;
-                }
-                refreshGitHubState();
-            });
-        });
-    });
 });
 
 function refreshGitHubState() {
@@ -142,6 +194,38 @@ function refreshGitHubState() {
 
         document.getElementById('chkAutoPublish').checked = resp.autoPublish !== false;
         if (resp.websiteUrl) lnkWebsite.href = resp.websiteUrl;
+
+        const cf = resp.cf || {};
+        const cfBadge = document.getElementById('cfBadge');
+        const cfStatusText = document.getElementById('cfStatusText');
+        const cfSetupBox = document.getElementById('cfSetupBox');
+        const chkAutoCf = document.getElementById('chkAutoCf');
+        if (chkAutoCf) chkAutoCf.checked = cf.autoSync !== false;
+
+        if (cfBadge && cfStatusText && cfSetupBox) {
+            if (!cf.hasSecret) {
+                cfBadge.className = 'badge badge-warn';
+                cfBadge.innerText = 'Secret Needed';
+                cfSetupBox.classList.remove('hidden');
+                cfStatusText.style.color = '#fbbf24';
+                cfStatusText.innerText = 'Add Control Panel Admin Secret once so finished scans auto-update AK College phones.';
+            } else {
+                cfBadge.className = 'badge badge-ok';
+                cfBadge.innerText = 'Connected';
+                const lastCf = cf.lastStatus;
+                if (lastCf && lastCf.state === 'success') {
+                    const cfWhen = lastCf.updatedAt ? new Date(lastCf.updatedAt).toLocaleString() : '';
+                    cfStatusText.style.color = '#34d399';
+                    cfStatusText.innerText = `Synced ${lastCf.count} students${cfWhen ? ' (' + cfWhen + ')' : ''}.`;
+                } else if (lastCf && lastCf.state === 'error') {
+                    cfStatusText.style.color = '#f87171';
+                    cfStatusText.innerText = `Last Android sync error: ${lastCf.message}`;
+                } else {
+                    cfStatusText.style.color = '#cbd5e1';
+                    cfStatusText.innerText = 'Auto-updates Android App student logins on every finished scan.';
+                }
+            }
+        }
 
         if (!resp.hasToken) {
             badge.className = 'badge badge-warn';

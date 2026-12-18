@@ -13,6 +13,7 @@
     "http://sjmsnew.rajasthan.gov.in/*",
     "https://api.github.com/*",
     "https://akinternationalcollege.github.io/*",
+    "https://priority-siren-relay.ak-college-alerts.workers.dev/*",
     "https://web.whatsapp.com/*"
   ],
   "background": {

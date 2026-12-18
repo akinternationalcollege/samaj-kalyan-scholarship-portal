@@ -15,6 +15,15 @@ const STORAGE_GH_CONFIG = 'sk_github_config_v1';
 const STORAGE_GH_STATUS = 'sk_github_status_v1';
 const STORAGE_LAST_SNAPSHOT = 'sk_last_scraped_snapshot_v1';
 
+const DEFAULT_CF_CONFIG = {
+    workerUrl: 'https://priority-siren-relay.ak-college-alerts.workers.dev',
+    adminSecret: '',
+    autoSync: true
+};
+
+const STORAGE_CF_CONFIG = 'sk_cloudflare_config_v1';
+const STORAGE_CF_STATUS = 'sk_cloudflare_status_v1';
+
 const YEAR_ORDER = {
     '2026-27': 0,
     '2025-26': 1,
@@ -308,6 +317,75 @@ async function savePublishStatus(statusObj) {
     await chrome.storage.local.set({ [STORAGE_GH_STATUS]: statusObj });
 }
 
+async function getCloudflareConfig() {
+    const res = await chrome.storage.local.get([STORAGE_CF_CONFIG, STORAGE_CF_STATUS]);
+    const cfCfg = { ...DEFAULT_CF_CONFIG, ...(res[STORAGE_CF_CONFIG] || {}) };
+    if (!cfCfg.workerUrl) cfCfg.workerUrl = DEFAULT_CF_CONFIG.workerUrl;
+    return { cfCfg, lastCfStatus: res[STORAGE_CF_STATUS] || null };
+}
+
+async function saveCloudflareStatus(statusObj) {
+    await chrome.storage.local.set({ [STORAGE_CF_STATUS]: statusObj });
+}
+
+async function syncDatasetToCloudflare(cfCfg, records, payloadHash) {
+    const baseUrl = String(cfCfg.workerUrl || DEFAULT_CF_CONFIG.workerUrl).replace(/\/+$/, '');
+    const secret = String(cfCfg.adminSecret || '').trim();
+    if (!secret) {
+        return { ok: false, needsSecret: true, error: 'Admin Secret not configured' };
+    }
+
+    await saveCloudflareStatus({
+        state: 'syncing',
+        message: `Syncing ${records.length} records to Android App...`,
+        count: records.length,
+        timestamp: Date.now()
+    });
+
+    try {
+        const resp = await fetch(`${baseUrl}/api/admin/students/sync`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'X-Admin-Secret': secret
+            },
+            body: JSON.stringify({ students: records })
+        });
+        const bodyText = await resp.text();
+        let parsed = null;
+        try {
+            parsed = bodyText ? JSON.parse(bodyText) : null;
+        } catch (e) {}
+
+        if (!resp.ok || !parsed || !parsed.ok) {
+            const msg = (parsed && parsed.error) ? parsed.error : `Cloudflare HTTP ${resp.status}`;
+            throw new Error(msg);
+        }
+
+        const nowIso = new Date().toISOString();
+        const okStatus = {
+            state: 'success',
+            count: parsed.count || records.length,
+            skipped: parsed.skipped || 0,
+            payloadHash,
+            updatedAt: nowIso,
+            timestamp: Date.now(),
+            message: `Synced ${parsed.count || records.length} students to Android App`
+        };
+        await saveCloudflareStatus(okStatus);
+        return { ok: true, ...okStatus };
+    } catch (err) {
+        const errStatus = {
+            state: 'error',
+            count: records.length,
+            timestamp: Date.now(),
+            message: err.message || 'Android App sync failed'
+        };
+        await saveCloudflareStatus(errStatus);
+        return { ok: false, error: errStatus.message };
+    }
+}
+
 async function fetchRemoteDatasetJson(cfg) {
     const baseApi = `https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}`;
     try {
@@ -403,17 +481,21 @@ async function handlePublishRequest(rawRecords, autoTrigger, options = {}) {
             }
         });
 
-        const { cfg, lastStatus } = await getConfig();
+        const [{ cfg, lastStatus }, { cfCfg, lastCfStatus }] = await Promise.all([
+            getConfig(),
+            getCloudflareConfig()
+        ]);
         const websiteUrl = getWebsiteUrl(cfg);
+        const wantGitHub = Boolean(cfg.token) && (!autoTrigger || cfg.autoPublish !== false);
+        const wantCloudflare = Boolean(cfCfg.adminSecret) && (!autoTrigger || cfCfg.autoSync !== false);
 
-        if (autoTrigger && cfg.autoPublish === false) {
-            return { ok: true, skippedDisabled: true, count: scannedNormalized.length, websiteUrl };
-        }
-
-        if (!cfg.token) {
+        if (!wantGitHub && !wantCloudflare) {
+            if (autoTrigger && (cfg.token || cfCfg.adminSecret)) {
+                return { ok: true, skippedDisabled: true, count: scannedNormalized.length, websiteUrl };
+            }
             const status = {
                 state: 'needs_token',
-                message: `Scan finished (${scannedNormalized.length} records). Add GitHub Token in Extension Popup to auto-publish.`,
+                message: `Scan finished (${scannedNormalized.length} records). Add GitHub Token or Admin Secret in Popup to auto-publish.`,
                 count: scannedNormalized.length,
                 websiteUrl,
                 timestamp: Date.now()
@@ -425,7 +507,7 @@ async function handlePublishRequest(rawRecords, autoTrigger, options = {}) {
         let finalRecords = scannedNormalized;
         let commitTitle = `Auto-update scholarship data (${scannedNormalized.length} records)`;
 
-        if (replaceMode === 'replace_sessions' && scannedSessions.length > 0) {
+        if (replaceMode === 'replace_sessions' && scannedSessions.length > 0 && cfg.token) {
             let existingRemote;
             try {
                 existingRemote = await fetchRemoteDatasetJson(cfg);
@@ -445,80 +527,131 @@ async function handlePublishRequest(rawRecords, autoTrigger, options = {}) {
         }
 
         const files = buildPortalFiles(finalRecords);
+        let ghResult = { skipped: true };
 
-        if (
-            autoTrigger &&
-            lastStatus &&
-            lastStatus.state === 'success' &&
-            lastStatus.payloadHash === files.payloadHash &&
-            Date.now() - (lastStatus.timestamp || 0) < 120000
-        ) {
-            return {
-                ok: true,
-                skippedDuplicate: true,
-                count: finalRecords.length,
-                scannedCount: scannedNormalized.length,
-                replaceMode,
-                scannedSessions,
-                commitSha: lastStatus.commitSha,
-                commitUrl: lastStatus.commitUrl,
-                websiteUrl
-            };
-        }
+        if (wantGitHub) {
+            const ghDuplicate =
+                autoTrigger &&
+                lastStatus &&
+                lastStatus.state === 'success' &&
+                lastStatus.payloadHash === files.payloadHash &&
+                Date.now() - (lastStatus.timestamp || 0) < 120000;
 
-        await savePublishStatus({
-            state: 'publishing',
-            message: `Publishing ${finalRecords.length} records to GitHub...`,
-            count: finalRecords.length,
-            websiteUrl,
-            timestamp: Date.now()
-        });
-
-        let commitResult;
-        try {
-            commitResult = await commitDatasetToGitHubOnce(cfg, files, finalRecords.length, commitTitle);
-        } catch (err) {
-            if (err.status === 409 || err.status === 422) {
-                commitResult = await commitDatasetToGitHubOnce(cfg, files, finalRecords.length, commitTitle);
+            if (ghDuplicate) {
+                ghResult = {
+                    ok: true,
+                    skippedDuplicate: true,
+                    commitSha: lastStatus.commitSha,
+                    commitUrl: lastStatus.commitUrl
+                };
             } else {
-                const errStatus = {
-                    state: 'error',
-                    message: err.message || 'GitHub publish failed',
+                await savePublishStatus({
+                    state: 'publishing',
+                    message: `Publishing ${finalRecords.length} records to GitHub...`,
                     count: finalRecords.length,
                     websiteUrl,
                     timestamp: Date.now()
-                };
-                await savePublishStatus(errStatus);
-                return { ok: false, error: errStatus.message, count: finalRecords.length, websiteUrl };
+                });
+
+                try {
+                    const commitResult = await commitDatasetToGitHubOnce(cfg, files, finalRecords.length, commitTitle);
+                    const successStatus = {
+                        state: 'success',
+                        message: replaceMode === 'replace_sessions' && scannedSessions.length > 0
+                            ? `Updated ${scannedSessions.join(',')} (${scannedNormalized.length} rows) • ${finalRecords.length} total on website`
+                            : `Published ${finalRecords.length} records to GitHub website`,
+                        count: finalRecords.length,
+                        scannedCount: scannedNormalized.length,
+                        replaceMode,
+                        scannedSessions,
+                        commitSha: commitResult.commitSha,
+                        commitUrl: commitResult.commitUrl,
+                        websiteUrl,
+                        payloadHash: files.payloadHash,
+                        updatedAt: files.updatedAt,
+                        timestamp: Date.now()
+                    };
+                    await savePublishStatus(successStatus);
+                    ghResult = { ok: true, commitSha: commitResult.commitSha, commitUrl: commitResult.commitUrl };
+                } catch (err) {
+                    if (err.status === 409 || err.status === 422) {
+                        try {
+                            const retryCommit = await commitDatasetToGitHubOnce(cfg, files, finalRecords.length, commitTitle);
+                            const successStatus = {
+                                state: 'success',
+                                message: replaceMode === 'replace_sessions' && scannedSessions.length > 0
+                                    ? `Updated ${scannedSessions.join(',')} (${scannedNormalized.length} rows) • ${finalRecords.length} total on website`
+                                    : `Published ${finalRecords.length} records to GitHub website`,
+                                count: finalRecords.length,
+                                scannedCount: scannedNormalized.length,
+                                replaceMode,
+                                scannedSessions,
+                                commitSha: retryCommit.commitSha,
+                                commitUrl: retryCommit.commitUrl,
+                                websiteUrl,
+                                payloadHash: files.payloadHash,
+                                updatedAt: files.updatedAt,
+                                timestamp: Date.now()
+                            };
+                            await savePublishStatus(successStatus);
+                            ghResult = { ok: true, commitSha: retryCommit.commitSha, commitUrl: retryCommit.commitUrl };
+                        } catch (retryErr) {
+                            const errStatus = {
+                                state: 'error',
+                                message: retryErr.message || 'GitHub publish failed',
+                                count: finalRecords.length,
+                                websiteUrl,
+                                timestamp: Date.now()
+                            };
+                            await savePublishStatus(errStatus);
+                            ghResult = { ok: false, error: errStatus.message };
+                        }
+                    } else {
+                        const errStatus = {
+                            state: 'error',
+                            message: err.message || 'GitHub publish failed',
+                            count: finalRecords.length,
+                            websiteUrl,
+                            timestamp: Date.now()
+                        };
+                        await savePublishStatus(errStatus);
+                        ghResult = { ok: false, error: errStatus.message };
+                    }
+                }
             }
         }
 
-        const successStatus = {
-            state: 'success',
-            message: replaceMode === 'replace_sessions' && scannedSessions.length > 0
-                ? `Updated ${scannedSessions.join(',')} (${scannedNormalized.length} rows) • ${finalRecords.length} total on website`
-                : `Published ${finalRecords.length} records to GitHub website`,
-            count: finalRecords.length,
-            scannedCount: scannedNormalized.length,
-            replaceMode,
-            scannedSessions,
-            commitSha: commitResult.commitSha,
-            commitUrl: commitResult.commitUrl,
-            websiteUrl,
-            payloadHash: files.payloadHash,
-            updatedAt: files.updatedAt,
-            timestamp: Date.now()
-        };
-        await savePublishStatus(successStatus);
+        let cfResult = { skipped: true };
+        if (wantCloudflare) {
+            const cfDuplicate =
+                autoTrigger &&
+                lastCfStatus &&
+                lastCfStatus.state === 'success' &&
+                lastCfStatus.payloadHash === files.payloadHash &&
+                Date.now() - (lastCfStatus.timestamp || 0) < 120000;
+
+            if (cfDuplicate) {
+                cfResult = { ok: true, skippedDuplicate: true, count: lastCfStatus.count || finalRecords.length };
+            } else {
+                cfResult = await syncDatasetToCloudflare(cfCfg, finalRecords, files.payloadHash);
+            }
+        }
+
+        const overallOk = (wantGitHub ? Boolean(ghResult.ok) : true) && (wantCloudflare ? Boolean(cfResult.ok) : true);
+        const errors = [];
+        if (wantGitHub && !ghResult.ok) errors.push(ghResult.error || 'GitHub publish failed');
+        if (wantCloudflare && !cfResult.ok) errors.push('Android App: ' + (cfResult.error || 'Sync failed'));
 
         return {
-            ok: true,
+            ok: overallOk || (wantGitHub && ghResult.ok) || (wantCloudflare && cfResult.ok),
+            error: errors.length > 0 ? errors.join(' | ') : undefined,
             count: finalRecords.length,
             scannedCount: scannedNormalized.length,
             replaceMode,
             scannedSessions,
-            commitSha: commitResult.commitSha,
-            commitUrl: commitResult.commitUrl,
+            commitSha: ghResult.commitSha,
+            commitUrl: ghResult.commitUrl,
+            cfSync: cfResult,
             websiteUrl,
             updatedAt: files.updatedAt
         };
@@ -534,8 +667,8 @@ if (typeof chrome !== 'undefined' && chrome.runtime && chrome.runtime.onMessage)
         if (!msg || !msg.action) return false;
 
         if (msg.action === 'GET_GH_STATE') {
-            Promise.all([getConfig(), chrome.storage.local.get([STORAGE_LAST_SNAPSHOT])])
-                .then(([{ cfg, lastStatus }, snapRes]) => {
+            Promise.all([getConfig(), getCloudflareConfig(), chrome.storage.local.get([STORAGE_LAST_SNAPSHOT])])
+                .then(([{ cfg, lastStatus }, { cfCfg, lastCfStatus }, snapRes]) => {
                     const snap = snapRes[STORAGE_LAST_SNAPSHOT] || null;
                     sendResponse({
                         ok: true,
@@ -546,11 +679,55 @@ if (typeof chrome !== 'undefined' && chrome.runtime && chrome.runtime.onMessage)
                         autoPublish: cfg.autoPublish !== false,
                         websiteUrl: getWebsiteUrl(cfg),
                         lastPublishStatus: lastStatus,
+                        cf: {
+                            hasSecret: Boolean(cfCfg.adminSecret),
+                            autoSync: cfCfg.autoSync !== false,
+                            workerUrl: cfCfg.workerUrl,
+                            lastStatus: lastCfStatus
+                        },
                         cachedCount: snap && Array.isArray(snap.records) ? snap.records.length : 0,
                         cachedAt: snap ? snap.savedAt : null
                     });
                 })
                 .catch(err => sendResponse({ ok: false, error: err.message }));
+            return true;
+        }
+
+        if (msg.action === 'SAVE_CF_CONFIG') {
+            if (sender.tab) {
+                sendResponse({ ok: false, error: 'Forbidden from tab context' });
+                return false;
+            }
+            (async () => {
+                const { cfCfg } = await getCloudflareConfig();
+                const updated = {
+                    workerUrl: String(msg.workerUrl || cfCfg.workerUrl || DEFAULT_CF_CONFIG.workerUrl).trim().replace(/\/+$/, ''),
+                    autoSync: msg.autoSync !== undefined ? Boolean(msg.autoSync) : cfCfg.autoSync,
+                    adminSecret: msg.adminSecret !== undefined && String(msg.adminSecret).trim() !== ''
+                        ? String(msg.adminSecret).trim()
+                        : (msg.clearSecret ? '' : cfCfg.adminSecret)
+                };
+
+                if (updated.adminSecret && msg.verifySecret !== false) {
+                    const verifyResp = await fetch(`${updated.workerUrl}/api/admin/state`, {
+                        headers: { 'X-Admin-Secret': updated.adminSecret }
+                    });
+                    if (!verifyResp.ok) {
+                        const errBody = await verifyResp.text().catch(() => '');
+                        let parsed = null;
+                        try { parsed = JSON.parse(errBody); } catch (e) {}
+                        throw new Error((parsed && parsed.error) || `Control Panel rejected secret (HTTP ${verifyResp.status})`);
+                    }
+                }
+
+                await chrome.storage.local.set({ [STORAGE_CF_CONFIG]: updated });
+                sendResponse({
+                    ok: true,
+                    hasSecret: Boolean(updated.adminSecret),
+                    autoSync: updated.autoSync,
+                    workerUrl: updated.workerUrl
+                });
+            })().catch(err => sendResponse({ ok: false, error: err.message }));
             return true;
         }
 
@@ -609,17 +786,24 @@ if (typeof chrome !== 'undefined' && chrome.runtime && chrome.runtime.onMessage)
                 sendResponse({ ok: false, error: 'Forbidden from tab context' });
                 return false;
             }
-            chrome.storage.local.get([STORAGE_LAST_SNAPSHOT])
-                .then(res => {
-                    const snap = res[STORAGE_LAST_SNAPSHOT];
-                    if (!snap || !Array.isArray(snap.records) || snap.records.length === 0) {
-                        return { ok: false, error: 'No completed scan snapshot cached yet.' };
-                    }
+            (async () => {
+                const res = await chrome.storage.local.get([STORAGE_LAST_SNAPSHOT]);
+                const snap = res[STORAGE_LAST_SNAPSHOT];
+                if (snap && Array.isArray(snap.records) && snap.records.length > 0) {
                     return handlePublishRequest(snap.records, false, {
                         replaceMode: snap.replaceMode,
                         scannedSessions: snap.scannedSessions
                     });
-                })
+                }
+                const { cfg } = await getConfig();
+                if (cfg.token) {
+                    const remoteRecords = await fetchRemoteDatasetJson(cfg);
+                    if (Array.isArray(remoteRecords) && remoteRecords.length > 0) {
+                        return handlePublishRequest(remoteRecords, false, { replaceMode: 'replace_all' });
+                    }
+                }
+                return { ok: false, error: 'No completed scan snapshot cached yet.' };
+            })()
                 .then(res => sendResponse(res))
                 .catch(err => sendResponse({ ok: false, error: err.message }));
             return true;
