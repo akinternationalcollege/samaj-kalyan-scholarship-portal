@@ -1325,7 +1325,7 @@ async function copyScraperScript() {
         }
 
         if (!scriptText) {
-            scriptText = `// Visit GitHub repo to download sso_scholarship_scraper.js\nwindow.open('https://github.com/revengerspro1/samaj-kalyan-scholarship-portal/blob/main/sso_scholarship_scraper.js', '_blank');`;
+            scriptText = `// Visit GitHub repo to download sso_scholarship_scraper.js\nwindow.open('https://github.com/akinternationalcollege/samaj-kalyan-scholarship-portal/blob/main/sso_scholarship_scraper.js', '_blank');`;
         }
 
         await navigator.clipboard.writeText(scriptText);

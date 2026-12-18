@@ -4,7 +4,7 @@
  */
 
 const DEFAULT_GH_CONFIG = {
-    owner: 'revengerspro1',
+    owner: 'akinternationalcollege',
     repo: 'samaj-kalyan-scholarship-portal',
     branch: 'main',
     autoPublish: true,
@@ -294,6 +294,9 @@ async function githubFetch(url, token, options = {}) {
 async function getConfig() {
     const res = await chrome.storage.local.get([STORAGE_GH_CONFIG, STORAGE_GH_STATUS]);
     const cfg = { ...DEFAULT_GH_CONFIG, ...(res[STORAGE_GH_CONFIG] || {}) };
+    if (!cfg.owner || cfg.owner === 'revengerspro1') {
+        cfg.owner = DEFAULT_GH_CONFIG.owner;
+    }
     return { cfg, lastStatus: res[STORAGE_GH_STATUS] || null };
 }
 
@@ -671,7 +674,7 @@ function isAllowedPortalSender(sender) {
     if (!sender || !sender.tab) return true; // Extension popup
     const u = String(sender.tab.url || '').toLowerCase();
     return (
-        u.startsWith('https://revengerspro1.github.io/samaj-kalyan-scholarship-portal') ||
+        u.startsWith('https://akinternationalcollege.github.io/samaj-kalyan-scholarship-portal') ||
         u.startsWith('http://localhost') ||
         u.startsWith('http://127.0.0.1') ||
         u.startsWith('file://')
@@ -701,7 +704,7 @@ async function emitWaProgress() {
     }
     try {
         const tabs = await chrome.tabs.query({
-            url: ['https://revengerspro1.github.io/samaj-kalyan-scholarship-portal/*', 'http://localhost/*', 'http://127.0.0.1/*']
+            url: ['https://akinternationalcollege.github.io/samaj-kalyan-scholarship-portal/*', 'http://localhost/*', 'http://127.0.0.1/*']
         });
         for (const t of tabs) {
             if (t.id && t.id !== waQueueState.portalTabId) {

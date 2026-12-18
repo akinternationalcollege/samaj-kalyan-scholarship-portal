@@ -1,6 +1,6 @@
 /**
  * Samaj Kalyan Auto-Extractor v5.2.0 - Portal Website Bridge
- * Connects https://revengerspro1.github.io/samaj-kalyan-scholarship-portal/ to Extension background worker.
+ * Connects https://akinternationalcollege.github.io/samaj-kalyan-scholarship-portal/ to Extension background worker.
  */
 (() => {
     const EXT_VERSION = '5.2.0';

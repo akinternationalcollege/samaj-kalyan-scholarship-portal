@@ -56,7 +56,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     document.getElementById('btnOpenWebsiteWa').addEventListener('click', () => {
-        chrome.tabs.create({ url: 'https://revengerspro1.github.io/samaj-kalyan-scholarship-portal/?wa=alerts' });
+        chrome.tabs.create({ url: 'https://akinternationalcollege.github.io/samaj-kalyan-scholarship-portal/?wa=alerts' });
     });
 
     document.getElementById('btnStopWaPopup').addEventListener('click', () => {

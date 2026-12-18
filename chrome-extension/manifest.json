@@ -12,7 +12,7 @@
     "https://sjmsnew.rajasthan.gov.in/*",
     "http://sjmsnew.rajasthan.gov.in/*",
     "https://api.github.com/*",
-    "https://revengerspro1.github.io/*",
+    "https://akinternationalcollege.github.io/*",
     "https://web.whatsapp.com/*"
   ],
   "background": {
@@ -50,7 +50,7 @@
     },
     {
       "matches": [
-        "https://revengerspro1.github.io/samaj-kalyan-scholarship-portal/*",
+        "https://akinternationalcollege.github.io/samaj-kalyan-scholarship-portal/*",
         "http://localhost/*",
         "http://127.0.0.1/*"
       ],

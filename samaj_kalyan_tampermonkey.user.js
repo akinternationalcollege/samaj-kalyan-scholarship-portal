@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Rajasthan Samaj Kalyan Scholarship Portal Auto-Scraper (2022-2027)
-// @namespace    https://github.com/revengerspro1/samaj-kalyan-scholarship-portal
+// @namespace    https://github.com/akinternationalcollege/samaj-kalyan-scholarship-portal
 // @version      2.5
 // @description  Automates student form extraction, biometric attendance, and audit trail extraction across all sessions (2022-23 to 2026-27) on sjmsnew.rajasthan.gov.in
 // @author       A K International College of Hotel Management, Laxmangarh (Sikar)
@@ -23,7 +23,7 @@
 (function () {
     // Redirects directly to the main scraper engine
     const script = document.createElement('script');
-    script.src = 'https://raw.githubusercontent.com/revengerspro1/samaj-kalyan-scholarship-portal/main/sso_scholarship_scraper.js?t=' + Date.now();
+    script.src = 'https://raw.githubusercontent.com/akinternationalcollege/samaj-kalyan-scholarship-portal/main/sso_scholarship_scraper.js?t=' + Date.now();
     script.onerror = function() {
         // Fallback: embed scraper directly if raw github is blocked
         console.log('[Tampermonkey] Loading embedded scraper engine...');
