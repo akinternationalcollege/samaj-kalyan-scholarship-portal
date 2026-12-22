@@ -1,5 +1,5 @@
-window.DEFAULT_DATA_VERSION = "2026-12-22T08:23:50.947Z|116";
-window.DEFAULT_DATA_UPDATED_AT = "2026-12-22T08:23:50.947Z";
+window.DEFAULT_DATA_VERSION = "2026-12-22T08:26:44.463Z|116";
+window.DEFAULT_DATA_UPDATED_AT = "2026-12-22T08:26:44.463Z";
 window.DEFAULT_SCHOLARSHIP_DATA = [
   {
     "id": 1797927719794,
@@ -1819,7 +1819,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
   },
   {
-    "id": 1796024811088,
+    "id": 1797927884245,
     "sr_no": 1,
     "academic_year": "2024-25",
     "submit_date": "15-05-2025 12:26:35 PM",
@@ -1836,7 +1836,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULED TRIBES",
     "current_status": "OBJECTION BY VERIFIER-SJE",
     "attendance_count": 1,
-    "pending_days": 564,
+    "pending_days": 586,
     "objection_details": "विद्यार्थी द्वारा मूल निवास पत्र ओरिजिनल अपलोड नहीं किया गया है विद्यार्थी द्वारा अंकतालिका ओरिजिनल अपलोड नहीं की गई है",
     "bank_name": "UNION BANK OF INDIA",
     "bank_acc": "683602010011621",
@@ -1884,7 +1884,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
   },
   {
-    "id": 1796024819116,
+    "id": 1797927889072,
     "sr_no": 2,
     "academic_year": "2024-25",
     "submit_date": "17-06-2025 12:12:37 PM",
@@ -1901,7 +1901,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
     "current_status": "OBJECTION BY INSTITUTE/ SCHOOL",
     "attendance_count": 1,
-    "pending_days": 531,
+    "pending_days": 553,
     "objection_details": "CORRECT",
     "bank_name": "FINO PAYMENTS BANK",
     "bank_acc": "20311983588",
@@ -1937,7 +1937,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
   },
   {
-    "id": 1796024824596,
+    "id": 1797927893257,
     "sr_no": 3,
     "academic_year": "2024-25",
     "submit_date": "17-06-2025 12:36:26 PM",
@@ -1954,7 +1954,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
     "current_status": "OBJECTION BY INSTITUTE/ SCHOOL",
     "attendance_count": 1,
-    "pending_days": 531,
+    "pending_days": 553,
     "objection_details": "OBJECTION BY INSTITUTE/ SCHOOL",
     "bank_name": "BANK OF INDIA",
     "bank_acc": "669510110007440",
@@ -1990,7 +1990,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
   },
   {
-    "id": 1796024830211,
+    "id": 1797927897418,
     "sr_no": 4,
     "academic_year": "2024-25",
     "submit_date": "19-06-2025 12:39:48 PM",
@@ -2007,7 +2007,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
     "current_status": "OBJECTION BY INSTITUTE/ SCHOOL",
     "attendance_count": 1,
-    "pending_days": 529,
+    "pending_days": 551,
     "objection_details": "FEES RASHID",
     "bank_name": "STATE BANK OF INDIA",
     "bank_acc": "37899827320",
@@ -2015,7 +2015,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "jan_aadhar": "XXXXVWH",
     "aadhaar": "XXXX-XXXX-1589",
     "district": "SIKAR",
-    "tehsil": "NECHWA",
+    "tehsil": "NECHHWA",
     "admission_date": "10/10/2024",
     "fee_amount": "70000.00",
     "fee_receipt_amount": "70000.00",
@@ -2043,7 +2043,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
   },
   {
-    "id": 1796024834469,
+    "id": 1797927904284,
     "sr_no": 5,
     "academic_year": "2024-25",
     "submit_date": "19-06-2025 12:42:42 PM",
@@ -2060,7 +2060,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
     "current_status": "OBJECTION BY INSTITUTE/ SCHOOL",
     "attendance_count": 0,
-    "pending_days": 529,
+    "pending_days": 551,
     "objection_details": "FEES RASHID",
     "bank_name": "Rajasthan Gramin Bank",
     "bank_acc": "21334055976",
@@ -2096,7 +2096,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
   },
   {
-    "id": 1796024840629,
+    "id": 1797927909264,
     "sr_no": 6,
     "academic_year": "2024-25",
     "submit_date": "30-07-2025 11:16:56 AM",
@@ -2113,7 +2113,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
     "current_status": "OBJECTION BY VERIFIER-SJE",
     "attendance_count": 1,
-    "pending_days": 488,
+    "pending_days": 510,
     "objection_details": "विद्यार्थी & संस्थान द्वारा शुल्क की कॉलेज से प्रमाणित रसीद अपलोड नहीं की गई है , विद्यार्थी द्वारा गत वर्ष की अंकतालिका ओरिजिनल अपलोड नहीं की गई है-ओरिजिनल अंकतालिका प्राप्त नहीं हुई हो तो",
     "bank_name": "PUNJAB NATIONAL BANK",
     "bank_acc": "7201001500010519",
@@ -2155,156 +2155,8 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
   },
   {
-    "id": 1796024845460,
+    "id": 1797927913515,
     "sr_no": 7,
-    "academic_year": "2024-25",
-    "submit_date": "04-11-2025 18:21:46 PM",
-    "student_name": "HEMANT KUMAR",
-    "father_name": "SUGNA RAM",
-    "mother_name": "KAMLA DEVI",
-    "dob": "09/05/2005",
-    "mobile_number": "8306410354",
-    "email": "HKH05677@GMAIL.COM",
-    "application_id": "SCHOLARSHIP/2024-25/6639138 (YEAR 2)",
-    "year_of_study": "YEAR 2",
-    "course": "BHM",
-    "caste_category": "SC",
-    "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
-    "current_status": "INCORRECT ACCOUNT NUMBER OR IFSCCODE",
-    "attendance_count": 2,
-    "pending_days": 391,
-    "objection_details": "As per Decision on file f9(4)Sch./Tech.Problem/Sjed/2024-06259-6419644, Para No 122",
-    "bank_name": "BARODA RAJASTHAN KSHETRIYA GRAMIN BANK",
-    "bank_acc": "43360100012351",
-    "ifsc": "BARB0BRGBXX",
-    "jan_aadhar": "XXXXPJT",
-    "aadhaar": "XXXX-XXXX-7433",
-    "district": "SIKAR",
-    "tehsil": "LACHHMANGARH",
-    "admission_date": "14/10/2024",
-    "fee_amount": "70000.00",
-    "fee_receipt_amount": "70000.00",
-    "audit_trail": [
-      {
-        "date": "04/11/2025 18:21:46",
-        "status": "INCORRECT ACCOUNT NUMBER OR IFSCCODE",
-        "by": "SYSTEM HQ",
-        "remark": "As per Decision on file f9(4)Sch./Tech.Problem/Sjed/2024-06259-6419644, Para No 122"
-      },
-      {
-        "date": "02/11/2025 17:13:39",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "AKCOLLEGEHM",
-        "remark": "OK"
-      },
-      {
-        "date": "27/09/2025 12:24:15",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "HK.332029",
-        "remark": "DONE"
-      },
-      {
-        "date": "30/07/2025 11:11:29",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJJP201319012851",
-        "remark": "विद्यार्थी & संस्थान द्वारा शुल्क की कॉलेज से प्रमाणित रसीद अपलोड नहीं की गई है ,UPLOAD CLEAR PDF OF BANK PASSBOOK विद्यार्थी द्वारा गत वर्ष की अंकतालिका ओरिजिनल अपलोड नहीं की गई है-ओरिजिनल अंकतालिका प्राप्त नहीं हुई हो तो"
-      },
-      {
-        "date": "17/06/2025 12:39:45",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "AKCOLLEGEHM",
-        "remark": "OK"
-      },
-      {
-        "date": "26/01/2025 16:36:07",
-        "status": "PENDING WITH INSTITUTE/ SCHOOL",
-        "by": "HK.332029",
-        "remark": ""
-      },
-      {
-        "date": "",
-        "status": "",
-        "by": "NSP",
-        "remark": ""
-      }
-    ],
-    "form_extracted": true,
-    "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
-  },
-  {
-    "id": 1796024850870,
-    "sr_no": 8,
-    "academic_year": "2024-25",
-    "submit_date": "20-02-2026 21:58:41 PM",
-    "student_name": "POOJA KUMARI MAHARDA",
-    "father_name": "SHRAWAN KUMAR",
-    "mother_name": "SUSHILA DEVI",
-    "dob": "31/01/2008",
-    "mobile_number": "7688904964",
-    "email": "P73336173@GMAIL.COM",
-    "application_id": "SCHOLARSHIP/2024-25/6878119 (YEAR 1)",
-    "year_of_study": "YEAR 1",
-    "course": "BHM",
-    "caste_category": "SC",
-    "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
-    "current_status": "OBJECTION BY VERIFIER-SJE",
-    "attendance_count": 1,
-    "pending_days": 283,
-    "objection_details": "विद्यार्थी द्वारा पोर्टल पर अपलोड मूल निवास ,जाति प्रमाण-पत्र AUTOVERIFIED/UPLOAD नहीं है- नवीन बनवाकर अपडेट करावे विद्यार्थी & संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई विद्यार्थी एवं संस्थान द्वारा अपलोड फीस रसीद का मिलान नहीं हो रहा है।",
-    "bank_name": "BANK OF BARODA",
-    "bank_acc": "56510100003680",
-    "ifsc": "BARB0PALRIX",
-    "jan_aadhar": "XXXXIMO",
-    "aadhaar": "XXXX-XXXX-0657",
-    "district": "SIKAR",
-    "tehsil": "LACHHMANGARH",
-    "admission_date": "10/10/2024",
-    "fee_amount": "70000.00",
-    "fee_receipt_amount": "70000.00",
-    "audit_trail": [
-      {
-        "date": "20/02/2026 21:58:41",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJSK202033011154",
-        "remark": "विद्यार्थी द्वारा पोर्टल पर अपलोड मूल निवास ,जाति प्रमाण-पत्र AUTOVERIFIED/UPLOAD नहीं है- नवीन बनवाकर अपडेट करावे विद्यार्थी & संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई विद्यार्थी एवं संस्थान द्वारा अपलोड फीस रसीद का मिलान नहीं हो रहा है।"
-      },
-      {
-        "date": "18/02/2026 12:41:07",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "AKCOLLEGEHM",
-        "remark": "DONE"
-      },
-      {
-        "date": "04/10/2025 11:19:52",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "POOJA94149",
-        "remark": "DONE"
-      },
-      {
-        "date": "19/06/2025 13:26:49",
-        "status": "OBJECTION BY INSTITUTE/ SCHOOL",
-        "by": "AKCOLLEGEHM",
-        "remark": "FEES RASHID"
-      },
-      {
-        "date": "26/03/2025 13:53:25",
-        "status": "PENDING WITH INSTITUTE/ SCHOOL",
-        "by": "POOJA94149",
-        "remark": ""
-      },
-      {
-        "date": "",
-        "status": "",
-        "by": "NSP",
-        "remark": ""
-      }
-    ],
-    "form_extracted": true,
-    "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
-  },
-  {
-    "id": 1796024855975,
-    "sr_no": 9,
     "academic_year": "2024-25",
     "submit_date": "23-02-2026 12:32:53 PM",
     "student_name": "ASHISH KUMAR",
@@ -2320,7 +2172,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
     "current_status": "OBJECTION BY VERIFIER-SJE",
     "attendance_count": 2,
-    "pending_days": 280,
+    "pending_days": 302,
     "objection_details": "UPADATE ANNUAL INCOME OF YOUR FAMILY ON PORTAL- पोर्टल पर वार्षिक आय 0.0 रूपये है, पोर्टल पर वार्षिक आय 0.0 से अपडेट नहीं हो रही है तो वार्षिक आय के सम्बन्ध में अन्य दस्तावेज के साथ शपथ पत्र भी अपलोड करे",
     "bank_name": "STATE BANK OF INDIA",
     "bank_acc": "61280819354",
@@ -2328,7 +2180,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "jan_aadhar": "XXXXKEB",
     "aadhaar": "XXXX-XXXX-9653",
     "district": "SIKAR",
-    "tehsil": "SRIMADHOPUR",
+    "tehsil": "SHRIMADHOPUR",
     "admission_date": "10/10/2024",
     "fee_amount": "70000.00",
     "fee_receipt_amount": "70000.00",
@@ -2374,8 +2226,8 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
   },
   {
-    "id": 1796024860219,
-    "sr_no": 10,
+    "id": 1797927918103,
+    "sr_no": 8,
     "academic_year": "2024-25",
     "submit_date": "04-06-2026 15:33:59 PM",
     "student_name": "PRAVINDRA KUMAR",
@@ -2391,7 +2243,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
     "current_status": "SCHOLARSHIP DISBURSED",
     "attendance_count": 2,
-    "pending_days": 179,
+    "pending_days": 201,
     "objection_details": "विद्यार्थी & संस्थान द्वारा शुल्क की कॉलेज से प्रमाणित रसीद अपलोड नहीं की गई है विद्यार्थी द्वारा बैंक पासबुक (ORGINAL) अपलोड नहीं की गई है विद्यार्थी द्वारा गत वर्ष की अंकतालिका ओरिजिनल अपलोड नहीं की गई है-",
     "bank_name": "Rajasthan Gramin Bank",
     "bank_acc": "21483106169",
@@ -2399,7 +2251,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "jan_aadhar": "XXXXCWX",
     "aadhaar": "XXXX-XXXX-6667",
     "district": "SIKAR",
-    "tehsil": "NECHWA",
+    "tehsil": "NECHHWA",
     "admission_date": "10/10/2024",
     "fee_amount": "70000.00",
     "fee_receipt_amount": "70000.00",
@@ -2475,103 +2327,8 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
   },
   {
-    "id": 1796024864282,
-    "sr_no": 11,
-    "academic_year": "2024-25",
-    "submit_date": "05-08-2026 10:17:14 AM",
-    "student_name": "RAJ KUMAR",
-    "father_name": "BHINYARAM",
-    "mother_name": "VIMLA DEVI",
-    "dob": "25/03/2006",
-    "mobile_number": "7849839196",
-    "email": "RKNAYAK5566@GMAIL.COM",
-    "application_id": "SCHOLARSHIP/2024-25/6782534 (YEAR 1)",
-    "year_of_study": "YEAR 1",
-    "course": "BHM",
-    "caste_category": "SC",
-    "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
-    "current_status": "OBJECTION BY VERIFIER-SJE",
-    "attendance_count": 1,
-    "pending_days": 117,
-    "objection_details": "राजस्थान ग्रामीण बैंक की नई पासबुक अपलोड करें फीस रसीद पर संस्था प्रधान के हस्ताक्षर व सील अंकित नहीं है।",
-    "bank_name": "RAJASTHAN GRAMIN BANK",
-    "bank_acc": "21107110188",
-    "ifsc": "RMGB0001107",
-    "jan_aadhar": "XXXXRKR",
-    "aadhaar": "XXXX-XXXX-3728",
-    "district": "CHURU",
-    "tehsil": "BIDASAR",
-    "admission_date": "24/10/2024",
-    "fee_amount": "70000.00",
-    "fee_receipt_amount": "70000.00",
-    "audit_trail": [
-      {
-        "date": "05/08/2026 10:17:14",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJSR201834006692",
-        "remark": "राजस्थान ग्रामीण बैंक की नई पासबुक अपलोड करें फीस रसीद पर संस्था प्रधान के हस्ताक्षर व सील अंकित नहीं है।"
-      },
-      {
-        "date": "04/08/2026 14:11:13",
-        "status": "DOMICILE AND CASTE CERTIFICATES HAVE BEEN VERIFIED BY THE INSTITUTE",
-        "by": "ANSH94149",
-        "remark": "it is ok as it should be"
-      },
-      {
-        "date": "04/08/2026 14:11:13",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "ANSH94149",
-        "remark": "ALL DETAILS ARE OK AS IT SHOULD ME CHECKED BY THE COLLEGE IT SHOULD PROCEED NOW"
-      },
-      {
-        "date": "23/06/2026 11:29:20",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "RAJ.KUMAR.CHURU",
-        "remark": "ALL IS DONE INCOMME AND PASSBOOK ACCOUNT NUMBER EVERY THINNG IS COMPLEATED FEES RECIPT IS OF 2024- 25"
-      },
-      {
-        "date": "23/02/2026 12:17:21",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJSK202033011154",
-        "remark": "बैंक (BRGKB) द्वारा सभी के खाता संख्या परिवर्तित किये गये है नवीन खाता संख्या जन आधार में अपडेट करवाकर छात्रवृति पोर्टल पर अपना प्रोफाईल अपडेट करे और नवीन बैंक पासबुक अपलोड करे,शैक्षणिक सत्र 2024-25 की कॉलेज से प्रमाणित फीस रशीद अपलोड करे।"
-      },
-      {
-        "date": "18/02/2026 14:09:30",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "AKCOLLEGEHM",
-        "remark": "OK"
-      },
-      {
-        "date": "24/09/2025 11:00:38",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "RAJ.KUMAR.CHURU",
-        "remark": "DONE"
-      },
-      {
-        "date": "19/06/2025 12:32:34",
-        "status": "OBJECTION BY INSTITUTE/ SCHOOL",
-        "by": "AKCOLLEGEHM",
-        "remark": "FEES RASHID"
-      },
-      {
-        "date": "05/03/2025 13:31:32",
-        "status": "PENDING WITH INSTITUTE/ SCHOOL",
-        "by": "RAJ.KUMAR.CHURU",
-        "remark": ""
-      },
-      {
-        "date": "",
-        "status": "",
-        "by": "NSP",
-        "remark": ""
-      }
-    ],
-    "form_extracted": true,
-    "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
-  },
-  {
-    "id": 1796024868980,
-    "sr_no": 12,
+    "id": 1797927924756,
+    "sr_no": 9,
     "academic_year": "2024-25",
     "submit_date": "25-08-2026 11:55:16 AM",
     "student_name": "ABHISHEK",
@@ -2587,7 +2344,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
     "current_status": "OBJECTION BY VERIFIER-SJE",
     "attendance_count": 1,
-    "pending_days": 97,
+    "pending_days": 119,
     "objection_details": "पूर्व कोर्स बीच में बन्‍द करने पर नवीन कोर्स में छात्रव़ति देय नही है व,शैक्षणिक सत्र 2024-25 की कॉलेज से प्रमाणित फीस रशीद अपलोड करे।,UPADATE ANNUAL INCOME OF YOUR FAMILY ON PORTAL- पोर्टल पर वार्षिक आय 0.0 रूपये है",
     "bank_name": "STATE BANK OF INDIA",
     "bank_acc": "61307780283",
@@ -2659,163 +2416,8 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
   },
   {
-    "id": 1796024873413,
-    "sr_no": 13,
-    "academic_year": "2024-25",
-    "submit_date": "25-08-2026 11:57:12 AM",
-    "student_name": "VIKASH",
-    "father_name": "TILOKA RAM",
-    "mother_name": "MOHANI DEVI",
-    "dob": "05/05/2005",
-    "mobile_number": "6367449604",
-    "email": "VV9478654@GMAIL.COM",
-    "application_id": "SCHOLARSHIP/2024-25/6587518 (YEAR 2)",
-    "year_of_study": "YEAR 2",
-    "course": "BHM",
-    "caste_category": "SC",
-    "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
-    "current_status": "OBJECTION BY VERIFIER-SJE",
-    "attendance_count": 2,
-    "pending_days": 97,
-    "objection_details": "विद्यार्थी द्वारा बैंक पासबुक (ORGINAL) अपलोड नहीं की गई है,विद्यार्थी एवं संस्थान द्वारा अपलोड गई फीस की रसीद अपूर्ण है",
-    "bank_name": "YES BANK",
-    "bank_acc": "066551400014953",
-    "ifsc": "YESB0000665",
-    "jan_aadhar": "XXXXGHP",
-    "aadhaar": "XXXX-XXXX-0183",
-    "district": "CHURU",
-    "tehsil": "RATANGARH",
-    "admission_date": "10/10/2024",
-    "fee_amount": "70000.00",
-    "fee_receipt_amount": "70000.00",
-    "audit_trail": [
-      {
-        "date": "25/08/2026 11:57:12",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJJP201319012851",
-        "remark": "विद्यार्थी द्वारा बैंक पासबुक (ORGINAL) अपलोड नहीं की गई है,विद्यार्थी एवं संस्थान द्वारा अपलोड गई फीस की रसीद अपूर्ण है"
-      },
-      {
-        "date": "23/08/2026 12:09:54",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "ANSH94149",
-        "remark": "OK"
-      },
-      {
-        "date": "10/08/2026 14:42:27",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "VV9478654",
-        "remark": "DONE"
-      },
-      {
-        "date": "30/05/2026 14:45:09",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJJP201319012851",
-        "remark": "विद्यार्थी द्वारा बैंक पासबुक (ORGINAL) अपलोड नहीं की गई है,विद्यार्थी एवं संस्थान द्वारा अपलोड रसीद अलग-अलग है।"
-      },
-      {
-        "date": "29/05/2026 17:39:01",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "ANSH94149",
-        "remark": "STUDENT IS SAYING CORRECT THAT HE HAS DONE DBT AND THIS IS HIS MAIN ACCOUNT WE HAVE VARIFIED IT"
-      },
-      {
-        "date": "29/05/2026 17:35:41",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "VV9478654",
-        "remark": "I HAVE UPLODED PASSBOOK OF RAJASTHAN KSHETRIYA GRAMIN BANK AND HAVE DONE DBT OF IT ALSO BECAUSE MY YES BANK ACCOUNT HAS BEEN CLOSED AND I AM NOT ABLE TO UPDATE IT ON THE SJE POTRTAL BUT THIS IS MY MAIN BANK ACCOUNT NOW"
-      },
-      {
-        "date": "29/05/2026 17:26:56",
-        "status": "OBJECTION BY INSTITUTE/ SCHOOL",
-        "by": "ANSH94149",
-        "remark": "PASS BOOK NOT VALID"
-      },
-      {
-        "date": "29/05/2026 17:23:39",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "VV9478654",
-        "remark": "OK"
-      },
-      {
-        "date": "11/05/2026 11:28:50",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJJP201319012851",
-        "remark": "विद्यार्थी द्वारा बैंक पासबुक (ORGINAL) अपलोड नहीं की गई है,विद्यार्थी द्वारा पोर्टल पर अपलोड मूल निवास प्रमाण-पत्र AUTOVERIFIED/UPLOAD नहीं है- नवीन बनवाकर अपडेट करावे,विद्यार्थी & संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई है"
-      },
-      {
-        "date": "11/05/2026 00:27:26",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "ANSH94149",
-        "remark": "DONE"
-      },
-      {
-        "date": "17/04/2026 11:57:45",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "VV9478654",
-        "remark": "DONE"
-      },
-      {
-        "date": "23/02/2026 12:27:40",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJSK202033011154",
-        "remark": "विद्यार्थी द्वारा बैंक पासबुक (ORGINAL) अपलोड नहीं की गई है,विद्यार्थी द्वारा पोर्टल पर अपलोड मूल निवास प्रमाण-पत्र AUTOVERIFIED/UPLOAD नहीं है- नवीन बनवाकर अपडेट करावे"
-      },
-      {
-        "date": "18/02/2026 14:26:15",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "AKCOLLEGEHM",
-        "remark": "OK"
-      },
-      {
-        "date": "28/10/2025 13:13:42",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "VV9478654",
-        "remark": "DONE"
-      },
-      {
-        "date": "28/10/2025 13:04:15",
-        "status": "OBJECTION BY INSTITUTE/ SCHOOL",
-        "by": "AKCOLLEGEHM",
-        "remark": "PASSSBOOK"
-      },
-      {
-        "date": "28/10/2025 12:59:59",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "VV9478654",
-        "remark": "DONE"
-      },
-      {
-        "date": "29/07/2025 17:53:47",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJJP201319012851",
-        "remark": "विद्यार्थी द्वारा अंकतालिका ओरिजिनल अपलोड नहीं की गई है,विद्यार्थी & संस्थान द्वारा शुल्क की कॉलेज से प्रमाणित रसीद अपलोड नहीं की गई है ,विद्यार्थी द्वारा बैंक पासबुक (ORGINAL) अपलोड नहीं की गई है"
-      },
-      {
-        "date": "17/06/2025 12:05:39",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "AKCOLLEGEHM",
-        "remark": "OK"
-      },
-      {
-        "date": "18/01/2025 20:51:50",
-        "status": "PENDING WITH INSTITUTE/ SCHOOL",
-        "by": "VV9478654",
-        "remark": ""
-      },
-      {
-        "date": "",
-        "status": "",
-        "by": "NSP",
-        "remark": ""
-      }
-    ],
-    "form_extracted": true,
-    "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
-  },
-  {
-    "id": 1796024878669,
-    "sr_no": 14,
+    "id": 1797927929985,
+    "sr_no": 10,
     "academic_year": "2024-25",
     "submit_date": "25-08-2026 12:09:57 PM",
     "student_name": "SANJAY CHOHAN",
@@ -2831,7 +2433,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
     "current_status": "OBJECTION BY VERIFIER-SJE",
     "attendance_count": 3,
-    "pending_days": 97,
+    "pending_days": 119,
     "objection_details": "विद्यार्थी एवं संस्थान द्वारा अपलोड फीस रसीद का मिलान नहीं हो रहा है। नवीन बैंक पासबुक अपलोड करे,ऑनलाईन पोर्टल पर खाता संख्या व अपलोड बैंक पास बुक में खाता संख्या अलग अलग है",
     "bank_name": "Rajasthan Gramin Bank",
     "bank_acc": "21504051729",
@@ -2921,8 +2523,8 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
   },
   {
-    "id": 1796024883686,
-    "sr_no": 15,
+    "id": 1797927934824,
+    "sr_no": 11,
     "academic_year": "2024-25",
     "submit_date": "01-09-2026 10:10:40 AM",
     "student_name": "HARISH KUMAR",
@@ -2938,7 +2540,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
     "current_status": "OBJECTION BY VERIFIER-SJE",
     "attendance_count": 1,
-    "pending_days": 90,
+    "pending_days": 112,
     "objection_details": "जाति प्रमाण-पत्र AUTOVERIFIED/UPLOAD नहीं है- नवीन बनवाकर अपडेट करावे UPADATE ANNUAL INCOME OF YOUR FAMILY ON PORTAL-पोर्टल पर वार्षिक आय 0.0 रूपये है, पोर्टल पर वार्षिक आय 0.0 से अपडेट नहीं हो रही है तो वार्षिक आय के सम्बन्ध में अन्य दस्तावेज के साथ शपथ पत्र भी अपलोड करे, विद्यार्थी द्वारा अपलोड गई फीस की रसीद अपूर्ण है-NOT PAID MENTION HAI",
     "bank_name": "Rajasthan Gramin Bank",
     "bank_acc": "21472114141",
@@ -3046,8 +2648,8 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
   },
   {
-    "id": 1796024887785,
-    "sr_no": 16,
+    "id": 1797927940741,
+    "sr_no": 12,
     "academic_year": "2024-25",
     "submit_date": "21-10-2026 11:18:12 AM",
     "student_name": "PRAVEEN KUMAR",
@@ -3063,7 +2665,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
     "current_status": "OBJECTION BY VERIFIER-SJE",
     "attendance_count": 1,
-    "pending_days": 40,
+    "pending_days": 62,
     "objection_details": "पोर्टल पर अंतिम उत्तीर्ण परीक्षा का विवरण सही भरे,UPADATE ANNUAL INCOME OF YOUR FAMILY ON PORTAL- पोर्टल पर वार्षिक आय 0.0 रूपये है, पोर्टल पर वार्षिक आय 0.0 से अपडेट नहीं हो रही है तो वार्षिक आय के सम्बन्ध में अन्य दस्तावेज के साथ शपथ पत्र भी अपलोड करे",
     "bank_name": "STATE BANK OF INDIA",
     "bank_acc": "44698722616",
@@ -3071,7 +2673,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "jan_aadhar": "XXXXOHP",
     "aadhaar": "XXXX-XXXX-8914",
     "district": "SIKAR",
-    "tehsil": "NECHWA",
+    "tehsil": "NECHHWA",
     "admission_date": "10/10/2024",
     "fee_amount": "70000.00",
     "fee_receipt_amount": "70000.00",
@@ -3177,312 +2779,8 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
   },
   {
-    "id": 1796024894365,
-    "sr_no": 17,
-    "academic_year": "2024-25",
-    "submit_date": "21-10-2026 11:28:27 AM",
-    "student_name": "YUVRAJ",
-    "father_name": "LILADHAR KHARDIA",
-    "mother_name": "MANJU DEVI",
-    "dob": "07/09/2005",
-    "mobile_number": "7014793138",
-    "email": "YUVRAJKHARDIYA01@GMAIL.COM",
-    "application_id": "SCHOLARSHIP/2024-25/6568862 (YEAR 2)",
-    "year_of_study": "YEAR 2",
-    "course": "BHM",
-    "caste_category": "SC",
-    "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
-    "current_status": "OBJECTION BY VERIFIER-SJE",
-    "attendance_count": 3,
-    "pending_days": 40,
-    "objection_details": "विद्यार्थी एवं संस्थान द्वारा अपलोड रसीद अलग-अलग है। विद्यार्थी/ संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई है,विद्यार्थी द्वारा अंकतालिका I ST YEAR अपलोड नहीं की गई है",
-    "bank_name": "STATE BANK OF INDIA",
-    "bank_acc": "61328326585",
-    "ifsc": "SBIN0032378",
-    "jan_aadhar": "XXXXORX",
-    "aadhaar": "XXXX-XXXX-6665",
-    "district": "JHUNJHUNU",
-    "tehsil": "BISAU",
-    "admission_date": "10/10/2024",
-    "fee_amount": "70000.00",
-    "fee_receipt_amount": "70000.00",
-    "audit_trail": [
-      {
-        "date": "21/10/2026 11:28:27",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJJP201319012851",
-        "remark": "विद्यार्थी एवं संस्थान द्वारा अपलोड रसीद अलग-अलग है। विद्यार्थी/ संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई है,विद्यार्थी द्वारा अंकतालिका I ST YEAR अपलोड नहीं की गई है"
-      },
-      {
-        "date": "18/10/2026 12:01:38",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "ANSH94149",
-        "remark": "OK"
-      },
-      {
-        "date": "19/09/2026 15:35:31",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "YOURAJKHARADIYA786",
-        "remark": "DONE"
-      },
-      {
-        "date": "25/08/2026 12:04:51",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJJP201319012851",
-        "remark": "विद्यार्थी एवं संस्थान द्वारा अपलोड रसीद अलग-अलग है। विद्यार्थी/ संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई है,विद्यार्थी द्वारा अंकतालिका ओरिजिनल अपलोड नहीं की गई है"
-      },
-      {
-        "date": "23/08/2026 12:59:52",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "ANSH94149",
-        "remark": "OK"
-      },
-      {
-        "date": "05/08/2026 16:15:27",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "YOURAJKHARADIYA786",
-        "remark": "DONE"
-      },
-      {
-        "date": "05/08/2026 10:15:34",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJSR201834006692",
-        "remark": "विद्यार्थी एवं संस्थान द्वारा अपलोड रसीद अलग-अलग है। विद्यार्थी/ संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई है"
-      },
-      {
-        "date": "04/08/2026 14:09:37",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "ANSH94149",
-        "remark": "ALL THINGS ARE COMPLEATELY OK NO MISTAKE IS IN THIS PROFILE KINDLY PROCEED NOW"
-      },
-      {
-        "date": "23/06/2026 12:57:18",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "YOURAJKHARADIYA786",
-        "remark": "DONE"
-      },
-      {
-        "date": "28/05/2026 11:01:58",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJJP201319012851",
-        "remark": "विद्यार्थी एवं संस्थान द्वारा अपलोड रसीद अलग-अलग है। विद्यार्थी/ संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई है"
-      },
-      {
-        "date": "28/05/2026 10:44:55",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "ANSH94149",
-        "remark": "OK"
-      },
-      {
-        "date": "15/05/2026 19:14:50",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "YOURAJKHARADIYA786",
-        "remark": "UPLOADED LAST EXAM MARKS SHEET AND FEES RECEIPT."
-      },
-      {
-        "date": "10/04/2026 16:46:03",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJSK202033011154",
-        "remark": "पोर्टल पर अंतिम उत्तीर्ण परीक्षा का विवरण सही भरे"
-      },
-      {
-        "date": "10/04/2026 11:59:14",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "AKCOLLEGEHM",
-        "remark": "OK"
-      },
-      {
-        "date": "29/03/2026 18:00:42",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "YOURAJKHARADIYA786",
-        "remark": "DONE"
-      },
-      {
-        "date": "23/02/2026 12:23:41",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJSK202033011154",
-        "remark": "विद्यार्थी द्वारा X अंकतालिका अपलोड नहीं की गई है"
-      },
-      {
-        "date": "18/02/2026 14:37:34",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "AKCOLLEGEHM",
-        "remark": "OK"
-      },
-      {
-        "date": "04/11/2025 08:50:29",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "YOURAJKHARADIYA786",
-        "remark": "DONE"
-      },
-      {
-        "date": "28/10/2025 10:20:16",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJJP201319012851",
-        "remark": "विद्यार्थी & संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई है (हस्‍ताक्षर ओरिजिनल नहीं है),विद्यार्थी द्वारा X अंकतालिका अपलोड नहीं की गई है"
-      },
-      {
-        "date": "23/09/2025 13:44:36",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "AKCOLLEGEHM",
-        "remark": "DONE"
-      },
-      {
-        "date": "15/07/2025 20:37:43",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "YOURAJKHARADIYA786",
-        "remark": "DONE"
-      },
-      {
-        "date": "10/05/2025 13:17:59",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJJP201319012851",
-        "remark": "विद्यार्थी द्वारा गत वर्ष की अंकतालिका ओरिजिनल अपलोड नहीं की गई है-ओरिजिनल अंकतालिका उपलब्ध नहीं हो तो संस्थान द्वारा प्रमाणित अंकतालिका अपलोड करे"
-      },
-      {
-        "date": "04/05/2025 13:21:00",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "AKCOLLEGEHM",
-        "remark": "OK"
-      },
-      {
-        "date": "04/05/2025 13:17:42",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "AKCOLLEGEHM",
-        "remark": "OK"
-      },
-      {
-        "date": "14/01/2025 20:25:54",
-        "status": "PENDING WITH INSTITUTE/ SCHOOL",
-        "by": "YOURAJKHARADIYA786",
-        "remark": ""
-      },
-      {
-        "date": "",
-        "status": "",
-        "by": "NSP",
-        "remark": ""
-      }
-    ],
-    "form_extracted": true,
-    "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
-  },
-  {
-    "id": 1796024900549,
-    "sr_no": 18,
-    "academic_year": "2024-25",
-    "submit_date": "04-11-2026 13:27:12 PM",
-    "student_name": "VISHAL KULDEEP",
-    "father_name": "SOHAN LAL KULDEEP",
-    "mother_name": "NANCHI DEVI",
-    "dob": "15/08/2000",
-    "mobile_number": "6378555288",
-    "email": "VISHALKULDEEP88@GMAIL.COM",
-    "application_id": "SCHOLARSHIP/2024-25/6580159 (YEAR 2)",
-    "year_of_study": "YEAR 2",
-    "course": "BHM",
-    "caste_category": "SC",
-    "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
-    "current_status": "OBJECTION BY VERIFIER-SJE",
-    "attendance_count": 3,
-    "pending_days": 26,
-    "objection_details": "विद्यार्थी द्वारा अपलोड गई फीस की रसीद अपूर्ण है-2024-25 KI UPLOAD KARE",
-    "bank_name": "STATE BANK OF INDIA",
-    "bank_acc": "61195388936",
-    "ifsc": "SBIN0032001",
-    "jan_aadhar": "XXXXTPR",
-    "aadhaar": "XXXX-XXXX-1486",
-    "district": "SIKAR",
-    "tehsil": "REENGUS",
-    "admission_date": "10/10/2024",
-    "fee_amount": "70000.00",
-    "fee_receipt_amount": "70000.00",
-    "audit_trail": [
-      {
-        "date": "04/11/2026 13:27:11",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJJP201319012851",
-        "remark": "विद्यार्थी द्वारा अपलोड गई फीस की रसीद अपूर्ण है-2024-25 KI UPLOAD KARE"
-      },
-      {
-        "date": "27/10/2026 11:42:38",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "ANSH94149",
-        "remark": "OK"
-      },
-      {
-        "date": "29/08/2026 13:35:56",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "VISHALKULDEEP",
-        "remark": "OK"
-      },
-      {
-        "date": "20/02/2026 21:47:37",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJSK202033011154",
-        "remark": "विद्यार्थी द्वारा अंकतालिका ओरिजिनल अपलोड नहीं की गई है,विद्यार्थी & संस्थान द्वारा शुल्क की कॉलेज से प्रमाणित रसीद अपलोड नहीं की गई है -SEAL PAR SIGN KARE,विद्यार्थी द्वारा X अंकतालिका ओरिजिनल अपलोड नहीं की गई है,विद्यार्थी एवं संस्थान द्वारा अपलोड फीस रसीद का मिलान नहीं हो रहा है।"
-      },
-      {
-        "date": "18/02/2026 12:23:24",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "AKCOLLEGEHM",
-        "remark": "OK"
-      },
-      {
-        "date": "27/09/2025 15:09:48",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "VISHALKULDEEP",
-        "remark": "DONE"
-      },
-      {
-        "date": "14/08/2025 16:39:40",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJJP201319012851",
-        "remark": "विद्यार्थी द्वारा अंकतालिका ओरिजिनल अपलोड नहीं की गई है,विद्यार्थी & संस्थान द्वारा शुल्क की कॉलेज से प्रमाणित रसीद अपलोड नहीं की गई है -SEAL PAR SIGN KARE,विद्यार्थी द्वारा X अंकतालिका ओरिजिनल अपलोड नहीं की गई है,विद्यार्थी एवं संस्थान द्वारा अपलोड फीस रसीद का मिलान नहीं हो रहा है।"
-      },
-      {
-        "date": "05/08/2025 19:57:38",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "AKCOLLEGEHM",
-        "remark": "OK"
-      },
-      {
-        "date": "02/08/2025 13:59:22",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "VISHALKULDEEP",
-        "remark": "DONE"
-      },
-      {
-        "date": "29/07/2025 17:48:04",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJJP201319012851",
-        "remark": "विद्यार्थी द्वारा अंकतालिका ओरिजिनल अपलोड नहीं की गई है,विद्यार्थी & संस्थान द्वारा शुल्क की कॉलेज से प्रमाणित रसीद अपलोड नहीं की गई है -SEAL PAR SIGN KARE"
-      },
-      {
-        "date": "17/06/2025 11:53:00",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "AKCOLLEGEHM",
-        "remark": "OK"
-      },
-      {
-        "date": "17/01/2025 15:58:06",
-        "status": "PENDING WITH INSTITUTE/ SCHOOL",
-        "by": "VISHALKULDEEP",
-        "remark": ""
-      },
-      {
-        "date": "",
-        "status": "",
-        "by": "NSP",
-        "remark": ""
-      }
-    ],
-    "form_extracted": true,
-    "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
-  },
-  {
-    "id": 1796024905256,
-    "sr_no": 19,
+    "id": 1797927945315,
+    "sr_no": 13,
     "academic_year": "2024-25",
     "submit_date": "26-11-2026 14:33:14 PM",
     "student_name": "PANKAJ KUMAR CHANDEL",
@@ -3498,7 +2796,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
     "current_status": "OBJECTION BY VERIFIER-SJE",
     "attendance_count": 1,
-    "pending_days": 4,
+    "pending_days": 26,
     "objection_details": "विद्यार्थी द्वारा LAST YEAR अंकतालिका ओरिजिनल अपलोड नहीं की गई है,विद्यार्थी द्वारा X अंकतालिका अपलोड नहीं की गई है",
     "bank_name": "CANARA BANK",
     "bank_acc": "4238101002696",
@@ -3558,133 +2856,8 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
   },
   {
-    "id": 1796024908379,
-    "sr_no": 20,
-    "academic_year": "2024-25",
-    "submit_date": "27-11-2026 10:27:48 AM",
-    "student_name": "MANOJ KUMAR MAHRIA",
-    "father_name": "BANWARI LAL",
-    "mother_name": "SANTRA DEVI",
-    "dob": "14/09/2006",
-    "mobile_number": "8955519594",
-    "email": "SANDEEPSANDEEPKUMARMAHRIA@GMAIL.COM",
-    "application_id": "SCHOLARSHIP/2024-25/6802708 (YEAR 1)",
-    "year_of_study": "YEAR 1",
-    "course": "BHM",
-    "caste_category": "SC",
-    "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
-    "current_status": "OBJECTION BY VERIFIER-SJE",
-    "attendance_count": 1,
-    "pending_days": 3,
-    "objection_details": "शैक्षणिक सत्र 2024-25 की कॉलेज से प्रमाणित फीस रशीद अपलोड करे-FEES RECEIPT KI DATE SAHI KARE",
-    "bank_name": "PUNJAB NATIONAL BANK",
-    "bank_acc": "05802121018804",
-    "ifsc": "PUNB0065700",
-    "jan_aadhar": "XXXXVHV",
-    "aadhaar": "XXXX-XXXX-5757",
-    "district": "SIKAR",
-    "tehsil": "FATEHPUR",
-    "admission_date": "10/10/2024",
-    "fee_amount": "70000.00",
-    "fee_receipt_amount": "70000.00",
-    "audit_trail": [
-      {
-        "date": "27/11/2026 10:27:48",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJJP201319012851",
-        "remark": "शैक्षणिक सत्र 2024-25 की कॉलेज से प्रमाणित फीस रशीद अपलोड करे-FEES RECEIPT KI DATE SAHI KARE"
-      },
-      {
-        "date": "26/11/2026 12:11:04",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "ANSH94149",
-        "remark": "DONE"
-      },
-      {
-        "date": "29/08/2026 13:01:55",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "MANOJ.KUMAR.MAHRIA",
-        "remark": "SANSHTHA PRADHAN DWARA PRAMANIT SHULK KI RASHEED LAGAI HUYI HI HAI. PURW COURSE KI SCHOLARSHIP PURV SAMAJ KALYAN ADHIKARI SURESH JI SHARMA KE NIRDESHAN MEIN UN DWARA BATAYI GAYI RASHI JAMA KARWADI GAYI THI CHALAN SHULK KI PRAMANIT RASHEED KE SATH HI UPLOAD KIYA GAYA HAI. MANNIYA SAMAJ KALYAN ADHIKARI SAHAB SE NIVEDAN HAI KI MERE FORM KO AAGE BADHANE KI KIRPA KARE DHANYAWAD. MANOJ KUMAR MAHARIA."
-      },
-      {
-        "date": "19/06/2026 11:55:07",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJJP201319012851",
-        "remark": "शैक्षणिक सत्र 2024-25 की कॉलेज से प्रमाणित फीस रशीद अपलोड करे।पूर्व कोर्स बीच में बन्‍द करने पर नवीन कोर्स में छात्रव़ति देय नही है-DEPOSIT COMPLETE AMOUNT,UPADATE ANNUAL INCOME OF YOUR FAMILY ON PORTAL- पोर्टल पर वार्षिक आय 0.0 रूपये है, पोर्टल पर वार्षिक आय 0.0 से अपडेट नहीं हो रही है तो वार्षिक आय के सम्बन्ध में अन्य दस्तावेज के साथ शपथ पत्र भी अपलोड करे,विद्यार्थी & संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई है"
-      },
-      {
-        "date": "18/06/2026 22:09:14",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "ANSH94149",
-        "remark": "OK PREVIOUS SCHOLERSHIP HAS BEEN DEPOSITED TO E GRASS PORTAL"
-      },
-      {
-        "date": "09/06/2026 13:13:01",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "MANOJ.KUMAR.MAHRIA",
-        "remark": "PREVIOUS SCHOLARSHIP PAYMENT DEPOSITED TO RAJASTHAN GOVERNMENT, DEPOSITED CHALLAN ATTACHED WITH FEES RECEIPT"
-      },
-      {
-        "date": "11/05/2026 11:26:22",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJJP201319012851",
-        "remark": "पूर्व कोर्स बीच में बन्‍द करने पर नवीन कोर्स में छात्रव़ति देय नही है व,विद्यार्थी एवं संस्थान द्वारा अपलोड फीस रसीद का मिलान नहीं हो रहा है।,विद्यार्थी द्वारा पोर्टल पर अपलोड मूल निवास प्रमाण PATR UPLOAD नहीं है UPADATE ANNUAL INCOME OF YOUR FAMILY ON PORTAL- पोर्टल पर वार्षिक आय 0.0 रूपये है, पोर्टल पर वार्षिक आय 0.0 से अपडेट नहीं हो रही है तो वार्षिक आय के सम्बन्ध में अन्य दस्तावेज के साथ शपथ पत्र भी अपलोड करे"
-      },
-      {
-        "date": "11/05/2026 00:26:30",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "ANSH94149",
-        "remark": "DONE"
-      },
-      {
-        "date": "17/04/2026 15:04:19",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "MANOJ.KUMAR.MAHRIA",
-        "remark": "UPDATED"
-      },
-      {
-        "date": "20/02/2026 22:35:43",
-        "status": "OBJECTION BY VERIFIER-SJE",
-        "by": "RJSK202033011154",
-        "remark": "कॉलेज द्वारा शुल्क रसीद की संस्था प्रधान से प्रमाणित कार्यालय प्रति अपलोड नहीं की गई है, कॉलेज से प्रमाणित फीस रसीद अपलोड करे विद्यार्थी द्वारा पोर्टल पर अपलोड मूल निवास ,जाति प्रमाण PATR UPLOAD नहीं है UPADATE ANNUAL INCOME OF YOUR FAMILY ON PORTAL- पोर्टल पर वार्षिक आय 0.0 रूपये है, पोर्टल पर वार्षिक आय 0.0 से अपडेट नहीं हो रही है तो वार्षिक आय के सम्बन्ध में अन्य दस्तावेज के साथ शपथ पत्र भी अपलोड करे"
-      },
-      {
-        "date": "18/02/2026 13:02:14",
-        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
-        "by": "AKCOLLEGEHM",
-        "remark": "OK"
-      },
-      {
-        "date": "26/09/2025 14:57:51",
-        "status": "OBJECTION CLARIFIED BY STUDENT",
-        "by": "MANOJ.KUMAR.MAHRIA",
-        "remark": "DONE"
-      },
-      {
-        "date": "19/06/2025 12:36:59",
-        "status": "OBJECTION BY INSTITUTE/ SCHOOL",
-        "by": "AKCOLLEGEHM",
-        "remark": "MARKSHEET FEES RASHID"
-      },
-      {
-        "date": "15/03/2025 16:12:37",
-        "status": "PENDING WITH INSTITUTE/ SCHOOL",
-        "by": "MANOJ.KUMAR.MAHRIA",
-        "remark": ""
-      },
-      {
-        "date": "",
-        "status": "",
-        "by": "NSP",
-        "remark": ""
-      }
-    ],
-    "form_extracted": true,
-    "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
-  },
-  {
-    "id": 1796024913900,
-    "sr_no": 21,
+    "id": 1797927949890,
+    "sr_no": 14,
     "academic_year": "2024-25",
     "submit_date": "27-11-2026 14:18:19 PM",
     "student_name": "SURESH KUMAR DANODIYA",
@@ -3700,7 +2873,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
     "current_status": "APPROVED BY DLO-SJE",
     "attendance_count": 2,
-    "pending_days": 3,
+    "pending_days": 25,
     "objection_details": "विद्यार्थी एवं संस्थान द्वारा अपलोड फीस रसीद का मिलान नहीं हो रहा है।,विद्यार्थी & संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई है, UNIVERSITY NAME MISMATCH IN LAST YEAR MARKSHEET",
     "bank_name": "PUNJAB NATIONAL BANK",
     "bank_acc": "1193101700012822",
@@ -3892,8 +3065,8 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
   },
   {
-    "id": 1796024918518,
-    "sr_no": 22,
+    "id": 1797927956668,
+    "sr_no": 15,
     "academic_year": "2024-25",
     "submit_date": "27-11-2026 14:18:19 PM",
     "student_name": "VIKRAM NAYAK",
@@ -3909,7 +3082,7 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
     "current_status": "APPROVED BY DLO-SJE",
     "attendance_count": 3,
-    "pending_days": 3,
+    "pending_days": 25,
     "objection_details": "विद्यार्थी द्वारा अपलोड गई फीस की रसीद अपूर्ण है-I YEAR KI UPLOAD NAHI HAI,विद्यार्थी & संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई है",
     "bank_name": "Rajasthan Gramin Bank",
     "bank_acc": "21780029514",
@@ -4041,10 +3214,10 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
   },
   {
-    "id": 1796024923522,
-    "sr_no": 23,
+    "id": 1797927961337,
+    "sr_no": 16,
     "academic_year": "2024-25",
-    "submit_date": "30-11-2026 10:48:17 AM",
+    "submit_date": "08-12-2026 16:47:20 PM",
     "student_name": "HIMANSHU",
     "father_name": "KAMLESH",
     "mother_name": "CHANDRAKALA",
@@ -4056,10 +3229,10 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "course": "BHM",
     "caste_category": "SC",
     "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
-    "current_status": "OBJECTION CLARIFIED BY STUDENT",
+    "current_status": "PENDING WITH DLO-SJE",
     "attendance_count": 2,
-    "pending_days": 0,
-    "objection_details": "विद्यार्थी द्वारा LAST YEAR अंकतालिका ओरिजिनल अपलोड नहीं की गई है",
+    "pending_days": 14,
+    "objection_details": "विद्यार्थी द्वारा LAST YEAR अंकतालिका ओरिजिनल अपलोड नहीं की गई है(SESSION/YEAR NOT CLEAR),विद्यार्थी द्वारा अपलोड गई फीस की रसीद अपूर्ण है-2024-25 KI UPLOAD KARE",
     "bank_name": "PUNJAB NATIONAL BANK",
     "bank_acc": "0544001700031452",
     "ifsc": "PUNB0054400",
@@ -4071,6 +3244,36 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
     "fee_amount": "70000.00",
     "fee_receipt_amount": "70000.00",
     "audit_trail": [
+      {
+        "date": "08/12/2026 16:47:20",
+        "status": "PENDING WITH DLO-SJE",
+        "by": "RJJP201319012851",
+        "remark": "OK"
+      },
+      {
+        "date": "08/12/2026 14:05:05",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "OK"
+      },
+      {
+        "date": "08/12/2026 11:02:52",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "HIMANSHU6082",
+        "remark": "OK"
+      },
+      {
+        "date": "30/11/2026 16:30:16",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "विद्यार्थी द्वारा LAST YEAR अंकतालिका ओरिजिनल अपलोड नहीं की गई है(SESSION/YEAR NOT CLEAR),विद्यार्थी द्वारा अपलोड गई फीस की रसीद अपूर्ण है-2024-25 KI UPLOAD KARE"
+      },
+      {
+        "date": "30/11/2026 13:53:44",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "OK"
+      },
       {
         "date": "30/11/2026 10:48:17",
         "status": "OBJECTION CLARIFIED BY STUDENT",
@@ -4177,6 +3380,1013 @@ window.DEFAULT_SCHOLARSHIP_DATA = [
         "date": "25/01/2025 23:25:57",
         "status": "PENDING WITH INSTITUTE/ SCHOOL",
         "by": "HIMANSHU6082",
+        "remark": ""
+      },
+      {
+        "date": "",
+        "status": "",
+        "by": "NSP",
+        "remark": ""
+      }
+    ],
+    "form_extracted": true,
+    "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
+  },
+  {
+    "id": 1797927967560,
+    "sr_no": 17,
+    "academic_year": "2024-25",
+    "submit_date": "08-12-2026 16:49:53 PM",
+    "student_name": "VISHAL KULDEEP",
+    "father_name": "SOHAN LAL KULDEEP",
+    "mother_name": "NANCHI DEVI",
+    "dob": "15/08/2000",
+    "mobile_number": "6378555288",
+    "email": "VISHALKULDEEP88@GMAIL.COM",
+    "application_id": "SCHOLARSHIP/2024-25/6580159 (YEAR 2)",
+    "year_of_study": "YEAR 2",
+    "course": "BHM",
+    "caste_category": "SC",
+    "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
+    "current_status": "PENDING WITH DLO-SJE",
+    "attendance_count": 3,
+    "pending_days": 14,
+    "objection_details": "विद्यार्थी द्वारा अपलोड गई फीस की रसीद अपूर्ण है-2024-25 KI UPLOAD KARE",
+    "bank_name": "STATE BANK OF INDIA",
+    "bank_acc": "61195388936",
+    "ifsc": "SBIN0032001",
+    "jan_aadhar": "XXXXTPR",
+    "aadhaar": "XXXX-XXXX-1486",
+    "district": "SIKAR",
+    "tehsil": "REENGUS",
+    "admission_date": "10/10/2024",
+    "fee_amount": "70000.00",
+    "fee_receipt_amount": "70000.00",
+    "audit_trail": [
+      {
+        "date": "08/12/2026 16:49:53",
+        "status": "PENDING WITH DLO-SJE",
+        "by": "RJJP201319012851",
+        "remark": "OK"
+      },
+      {
+        "date": "08/12/2026 14:06:07",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "OK"
+      },
+      {
+        "date": "08/12/2026 11:46:30",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "VISHALKULDEEP",
+        "remark": "OK"
+      },
+      {
+        "date": "04/11/2026 13:27:11",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "विद्यार्थी द्वारा अपलोड गई फीस की रसीद अपूर्ण है-2024-25 KI UPLOAD KARE"
+      },
+      {
+        "date": "27/10/2026 11:42:38",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "OK"
+      },
+      {
+        "date": "29/08/2026 13:35:56",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "VISHALKULDEEP",
+        "remark": "OK"
+      },
+      {
+        "date": "20/02/2026 21:47:37",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJSK202033011154",
+        "remark": "विद्यार्थी द्वारा अंकतालिका ओरिजिनल अपलोड नहीं की गई है,विद्यार्थी & संस्थान द्वारा शुल्क की कॉलेज से प्रमाणित रसीद अपलोड नहीं की गई है -SEAL PAR SIGN KARE,विद्यार्थी द्वारा X अंकतालिका ओरिजिनल अपलोड नहीं की गई है,विद्यार्थी एवं संस्थान द्वारा अपलोड फीस रसीद का मिलान नहीं हो रहा है।"
+      },
+      {
+        "date": "18/02/2026 12:23:24",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "AKCOLLEGEHM",
+        "remark": "OK"
+      },
+      {
+        "date": "27/09/2025 15:09:48",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "VISHALKULDEEP",
+        "remark": "DONE"
+      },
+      {
+        "date": "14/08/2025 16:39:40",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "विद्यार्थी द्वारा अंकतालिका ओरिजिनल अपलोड नहीं की गई है,विद्यार्थी & संस्थान द्वारा शुल्क की कॉलेज से प्रमाणित रसीद अपलोड नहीं की गई है -SEAL PAR SIGN KARE,विद्यार्थी द्वारा X अंकतालिका ओरिजिनल अपलोड नहीं की गई है,विद्यार्थी एवं संस्थान द्वारा अपलोड फीस रसीद का मिलान नहीं हो रहा है।"
+      },
+      {
+        "date": "05/08/2025 19:57:38",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "AKCOLLEGEHM",
+        "remark": "OK"
+      },
+      {
+        "date": "02/08/2025 13:59:22",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "VISHALKULDEEP",
+        "remark": "DONE"
+      },
+      {
+        "date": "29/07/2025 17:48:04",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "विद्यार्थी द्वारा अंकतालिका ओरिजिनल अपलोड नहीं की गई है,विद्यार्थी & संस्थान द्वारा शुल्क की कॉलेज से प्रमाणित रसीद अपलोड नहीं की गई है -SEAL PAR SIGN KARE"
+      },
+      {
+        "date": "17/06/2025 11:53:00",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "AKCOLLEGEHM",
+        "remark": "OK"
+      },
+      {
+        "date": "17/01/2025 15:58:06",
+        "status": "PENDING WITH INSTITUTE/ SCHOOL",
+        "by": "VISHALKULDEEP",
+        "remark": ""
+      },
+      {
+        "date": "",
+        "status": "",
+        "by": "NSP",
+        "remark": ""
+      }
+    ],
+    "form_extracted": true,
+    "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
+  },
+  {
+    "id": 1797927972691,
+    "sr_no": 18,
+    "academic_year": "2024-25",
+    "submit_date": "15-12-2026 15:24:31 PM",
+    "student_name": "MANOJ KUMAR MAHRIA",
+    "father_name": "BANWARI LAL",
+    "mother_name": "SANTRA DEVI",
+    "dob": "14/09/2006",
+    "mobile_number": "8955519594",
+    "email": "SANDEEPSANDEEPKUMARMAHRIA@GMAIL.COM",
+    "application_id": "SCHOLARSHIP/2024-25/6802708 (YEAR 1)",
+    "year_of_study": "YEAR 1",
+    "course": "BHM",
+    "caste_category": "SC",
+    "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
+    "current_status": "OBJECTION BY VERIFIER-SJE",
+    "attendance_count": 1,
+    "pending_days": 7,
+    "objection_details": "ADMISSION IN ANOTHER COLLEGE ALSO(SHRI B.D. TODI PG COLLEGE, SIKAR), CHALAN IS INCOMPLETE",
+    "bank_name": "PUNJAB NATIONAL BANK",
+    "bank_acc": "05802121018804",
+    "ifsc": "PUNB0065700",
+    "jan_aadhar": "XXXXVHV",
+    "aadhaar": "XXXX-XXXX-5757",
+    "district": "SIKAR",
+    "tehsil": "FATEHPUR",
+    "admission_date": "10/10/2024",
+    "fee_amount": "70000.00",
+    "fee_receipt_amount": "70000.00",
+    "audit_trail": [
+      {
+        "date": "15/12/2026 15:24:31",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "ADMISSION IN ANOTHER COLLEGE ALSO(SHRI B.D. TODI PG COLLEGE, SIKAR), CHALAN IS INCOMPLETE"
+      },
+      {
+        "date": "15/12/2026 14:37:04",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "SAB SHI HA SIR"
+      },
+      {
+        "date": "15/12/2026 14:27:30",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "MANOJ.KUMAR.MAHRIA",
+        "remark": "OK"
+      },
+      {
+        "date": "27/11/2026 10:27:48",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "शैक्षणिक सत्र 2024-25 की कॉलेज से प्रमाणित फीस रशीद अपलोड करे-FEES RECEIPT KI DATE SAHI KARE"
+      },
+      {
+        "date": "26/11/2026 12:11:04",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "DONE"
+      },
+      {
+        "date": "29/08/2026 13:01:55",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "MANOJ.KUMAR.MAHRIA",
+        "remark": "SANSHTHA PRADHAN DWARA PRAMANIT SHULK KI RASHEED LAGAI HUYI HI HAI. PURW COURSE KI SCHOLARSHIP PURV SAMAJ KALYAN ADHIKARI SURESH JI SHARMA KE NIRDESHAN MEIN UN DWARA BATAYI GAYI RASHI JAMA KARWADI GAYI THI CHALAN SHULK KI PRAMANIT RASHEED KE SATH HI UPLOAD KIYA GAYA HAI. MANNIYA SAMAJ KALYAN ADHIKARI SAHAB SE NIVEDAN HAI KI MERE FORM KO AAGE BADHANE KI KIRPA KARE DHANYAWAD. MANOJ KUMAR MAHARIA."
+      },
+      {
+        "date": "19/06/2026 11:55:07",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "शैक्षणिक सत्र 2024-25 की कॉलेज से प्रमाणित फीस रशीद अपलोड करे।पूर्व कोर्स बीच में बन्‍द करने पर नवीन कोर्स में छात्रव़ति देय नही है-DEPOSIT COMPLETE AMOUNT,UPADATE ANNUAL INCOME OF YOUR FAMILY ON PORTAL- पोर्टल पर वार्षिक आय 0.0 रूपये है, पोर्टल पर वार्षिक आय 0.0 से अपडेट नहीं हो रही है तो वार्षिक आय के सम्बन्ध में अन्य दस्तावेज के साथ शपथ पत्र भी अपलोड करे,विद्यार्थी & संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई है"
+      },
+      {
+        "date": "18/06/2026 22:09:14",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "OK PREVIOUS SCHOLERSHIP HAS BEEN DEPOSITED TO E GRASS PORTAL"
+      },
+      {
+        "date": "09/06/2026 13:13:01",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "MANOJ.KUMAR.MAHRIA",
+        "remark": "PREVIOUS SCHOLARSHIP PAYMENT DEPOSITED TO RAJASTHAN GOVERNMENT, DEPOSITED CHALLAN ATTACHED WITH FEES RECEIPT"
+      },
+      {
+        "date": "11/05/2026 11:26:22",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "पूर्व कोर्स बीच में बन्‍द करने पर नवीन कोर्स में छात्रव़ति देय नही है व,विद्यार्थी एवं संस्थान द्वारा अपलोड फीस रसीद का मिलान नहीं हो रहा है।,विद्यार्थी द्वारा पोर्टल पर अपलोड मूल निवास प्रमाण PATR UPLOAD नहीं है UPADATE ANNUAL INCOME OF YOUR FAMILY ON PORTAL- पोर्टल पर वार्षिक आय 0.0 रूपये है, पोर्टल पर वार्षिक आय 0.0 से अपडेट नहीं हो रही है तो वार्षिक आय के सम्बन्ध में अन्य दस्तावेज के साथ शपथ पत्र भी अपलोड करे"
+      },
+      {
+        "date": "11/05/2026 00:26:30",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "DONE"
+      },
+      {
+        "date": "17/04/2026 15:04:19",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "MANOJ.KUMAR.MAHRIA",
+        "remark": "UPDATED"
+      },
+      {
+        "date": "20/02/2026 22:35:43",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJSK202033011154",
+        "remark": "कॉलेज द्वारा शुल्क रसीद की संस्था प्रधान से प्रमाणित कार्यालय प्रति अपलोड नहीं की गई है, कॉलेज से प्रमाणित फीस रसीद अपलोड करे विद्यार्थी द्वारा पोर्टल पर अपलोड मूल निवास ,जाति प्रमाण PATR UPLOAD नहीं है UPADATE ANNUAL INCOME OF YOUR FAMILY ON PORTAL- पोर्टल पर वार्षिक आय 0.0 रूपये है, पोर्टल पर वार्षिक आय 0.0 से अपडेट नहीं हो रही है तो वार्षिक आय के सम्बन्ध में अन्य दस्तावेज के साथ शपथ पत्र भी अपलोड करे"
+      },
+      {
+        "date": "18/02/2026 13:02:14",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "AKCOLLEGEHM",
+        "remark": "OK"
+      },
+      {
+        "date": "26/09/2025 14:57:51",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "MANOJ.KUMAR.MAHRIA",
+        "remark": "DONE"
+      },
+      {
+        "date": "19/06/2025 12:36:59",
+        "status": "OBJECTION BY INSTITUTE/ SCHOOL",
+        "by": "AKCOLLEGEHM",
+        "remark": "MARKSHEET FEES RASHID"
+      },
+      {
+        "date": "15/03/2025 16:12:37",
+        "status": "PENDING WITH INSTITUTE/ SCHOOL",
+        "by": "MANOJ.KUMAR.MAHRIA",
+        "remark": ""
+      },
+      {
+        "date": "",
+        "status": "",
+        "by": "NSP",
+        "remark": ""
+      }
+    ],
+    "form_extracted": true,
+    "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
+  },
+  {
+    "id": 1797927977173,
+    "sr_no": 19,
+    "academic_year": "2024-25",
+    "submit_date": "18-12-2026 12:12:51 PM",
+    "student_name": "RAJ KUMAR",
+    "father_name": "BHINYARAM",
+    "mother_name": "VIMLA DEVI",
+    "dob": "25/03/2006",
+    "mobile_number": "7849839196",
+    "email": "RKNAYAK5566@GMAIL.COM",
+    "application_id": "SCHOLARSHIP/2024-25/6782534 (YEAR 1)",
+    "year_of_study": "YEAR 1",
+    "course": "BHM",
+    "caste_category": "SC",
+    "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
+    "current_status": "OBJECTION BY INSTITUTE/ SCHOOL",
+    "attendance_count": 1,
+    "pending_days": 4,
+    "objection_details": "UPLOAD",
+    "bank_name": "RAJASTHAN GRAMIN BANK",
+    "bank_acc": "21107110188",
+    "ifsc": "RMGB0001107",
+    "jan_aadhar": "XXXXRKR",
+    "aadhaar": "XXXX-XXXX-3728",
+    "district": "CHURU",
+    "tehsil": "BIDASAR",
+    "admission_date": "24/10/2024",
+    "fee_amount": "70000.00",
+    "fee_receipt_amount": "70000.00",
+    "audit_trail": [
+      {
+        "date": "18/12/2026 12:12:51",
+        "status": "OBJECTION BY INSTITUTE/ SCHOOL",
+        "by": "ANSH94149",
+        "remark": "UPLOAD"
+      },
+      {
+        "date": "17/12/2026 14:12:52",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "RAJ.KUMAR.CHURU",
+        "remark": "OK"
+      },
+      {
+        "date": "05/08/2026 10:17:14",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJSR201834006692",
+        "remark": "राजस्थान ग्रामीण बैंक की नई पासबुक अपलोड करें फीस रसीद पर संस्था प्रधान के हस्ताक्षर व सील अंकित नहीं है।"
+      },
+      {
+        "date": "04/08/2026 14:11:13",
+        "status": "DOMICILE AND CASTE CERTIFICATES HAVE BEEN VERIFIED BY THE INSTITUTE",
+        "by": "ANSH94149",
+        "remark": "it is ok as it should be"
+      },
+      {
+        "date": "04/08/2026 14:11:13",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "ALL DETAILS ARE OK AS IT SHOULD ME CHECKED BY THE COLLEGE IT SHOULD PROCEED NOW"
+      },
+      {
+        "date": "23/06/2026 11:29:20",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "RAJ.KUMAR.CHURU",
+        "remark": "ALL IS DONE INCOMME AND PASSBOOK ACCOUNT NUMBER EVERY THINNG IS COMPLEATED FEES RECIPT IS OF 2024- 25"
+      },
+      {
+        "date": "23/02/2026 12:17:21",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJSK202033011154",
+        "remark": "बैंक (BRGKB) द्वारा सभी के खाता संख्या परिवर्तित किये गये है नवीन खाता संख्या जन आधार में अपडेट करवाकर छात्रवृति पोर्टल पर अपना प्रोफाईल अपडेट करे और नवीन बैंक पासबुक अपलोड करे,शैक्षणिक सत्र 2024-25 की कॉलेज से प्रमाणित फीस रशीद अपलोड करे।"
+      },
+      {
+        "date": "18/02/2026 14:09:30",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "AKCOLLEGEHM",
+        "remark": "OK"
+      },
+      {
+        "date": "24/09/2025 11:00:38",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "RAJ.KUMAR.CHURU",
+        "remark": "DONE"
+      },
+      {
+        "date": "19/06/2025 12:32:34",
+        "status": "OBJECTION BY INSTITUTE/ SCHOOL",
+        "by": "AKCOLLEGEHM",
+        "remark": "FEES RASHID"
+      },
+      {
+        "date": "05/03/2025 13:31:32",
+        "status": "PENDING WITH INSTITUTE/ SCHOOL",
+        "by": "RAJ.KUMAR.CHURU",
+        "remark": ""
+      },
+      {
+        "date": "",
+        "status": "",
+        "by": "NSP",
+        "remark": ""
+      }
+    ],
+    "form_extracted": true,
+    "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
+  },
+  {
+    "id": 1797927983477,
+    "sr_no": 20,
+    "academic_year": "2024-25",
+    "submit_date": "18-12-2026 18:02:53 PM",
+    "student_name": "YUVRAJ",
+    "father_name": "LILADHAR KHARDIA",
+    "mother_name": "MANJU DEVI",
+    "dob": "07/09/2005",
+    "mobile_number": "7014793138",
+    "email": "YUVRAJKHARDIYA01@GMAIL.COM",
+    "application_id": "SCHOLARSHIP/2024-25/6568862 (YEAR 2)",
+    "year_of_study": "YEAR 2",
+    "course": "BHM",
+    "caste_category": "SC",
+    "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
+    "current_status": "OBJECTION CLARIFIED BY STUDENT",
+    "attendance_count": 3,
+    "pending_days": 4,
+    "objection_details": "विद्यार्थी द्वारा अपलोड गई फीस की रसीद अपूर्ण है-II YEAR ME STUDY KAR RAHE TO II YEAR KI HI RECIPT UPLOAD KARE",
+    "bank_name": "STATE BANK OF INDIA",
+    "bank_acc": "61328326585",
+    "ifsc": "SBIN0032378",
+    "jan_aadhar": "XXXXORX",
+    "aadhaar": "XXXX-XXXX-6665",
+    "district": "JHUNJHUNU",
+    "tehsil": "BISAU",
+    "admission_date": "10/10/2024",
+    "fee_amount": "70000.00",
+    "fee_receipt_amount": "70000.00",
+    "audit_trail": [
+      {
+        "date": "18/12/2026 18:02:53",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "YOURAJKHARADIYA786",
+        "remark": "OK"
+      },
+      {
+        "date": "16/12/2026 15:52:58",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "विद्यार्थी द्वारा अपलोड गई फीस की रसीद अपूर्ण है-II YEAR ME STUDY KAR RAHE TO II YEAR KI HI RECIPT UPLOAD KARE"
+      },
+      {
+        "date": "16/12/2026 15:44:38",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "AAB SAME HA"
+      },
+      {
+        "date": "16/12/2026 12:00:45",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "YOURAJKHARADIYA786",
+        "remark": "OK"
+      },
+      {
+        "date": "10/12/2026 11:46:11",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "विद्यार्थी एवं संस्थान द्वारा अपलोड फीस रसीद का मिलान नहीं हो रहा है।, विद्यार्थी द्वारा अपलोड की गई अंकतालिका गत वर्ष की नहीं है"
+      },
+      {
+        "date": "10/12/2026 11:19:06",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "OK"
+      },
+      {
+        "date": "08/12/2026 15:32:31",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "YOURAJKHARADIYA786",
+        "remark": "OK"
+      },
+      {
+        "date": "04/12/2026 10:10:14",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "विद्यार्थी एवं संस्थान द्वारा अपलोड रसीद अलग-अलग है।,विद्यार्थी द्वारा अपलोड की गई अंकतालिका गत वर्ष की नहीं है-II SEMESTER KI BHI UPLOAD KARE,शैक्षणिक सत्र 2024-25 की कॉलेज से प्रमाणित फीस रशीद अपलोड करे।"
+      },
+      {
+        "date": "02/12/2026 23:18:34",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "OK"
+      },
+      {
+        "date": "02/12/2026 12:37:15",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "YOURAJKHARADIYA786",
+        "remark": "OK"
+      },
+      {
+        "date": "21/10/2026 11:28:27",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "विद्यार्थी एवं संस्थान द्वारा अपलोड रसीद अलग-अलग है। विद्यार्थी/ संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई है,विद्यार्थी द्वारा अंकतालिका I ST YEAR अपलोड नहीं की गई है"
+      },
+      {
+        "date": "18/10/2026 12:01:38",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "OK"
+      },
+      {
+        "date": "19/09/2026 15:35:31",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "YOURAJKHARADIYA786",
+        "remark": "DONE"
+      },
+      {
+        "date": "25/08/2026 12:04:51",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "विद्यार्थी एवं संस्थान द्वारा अपलोड रसीद अलग-अलग है। विद्यार्थी/ संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई है,विद्यार्थी द्वारा अंकतालिका ओरिजिनल अपलोड नहीं की गई है"
+      },
+      {
+        "date": "23/08/2026 12:59:52",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "OK"
+      },
+      {
+        "date": "05/08/2026 16:15:27",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "YOURAJKHARADIYA786",
+        "remark": "DONE"
+      },
+      {
+        "date": "05/08/2026 10:15:34",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJSR201834006692",
+        "remark": "विद्यार्थी एवं संस्थान द्वारा अपलोड रसीद अलग-अलग है। विद्यार्थी/ संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई है"
+      },
+      {
+        "date": "04/08/2026 14:09:37",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "ALL THINGS ARE COMPLEATELY OK NO MISTAKE IS IN THIS PROFILE KINDLY PROCEED NOW"
+      },
+      {
+        "date": "23/06/2026 12:57:18",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "YOURAJKHARADIYA786",
+        "remark": "DONE"
+      },
+      {
+        "date": "28/05/2026 11:01:58",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "विद्यार्थी एवं संस्थान द्वारा अपलोड रसीद अलग-अलग है। विद्यार्थी/ संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई है"
+      },
+      {
+        "date": "28/05/2026 10:44:55",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "OK"
+      },
+      {
+        "date": "15/05/2026 19:14:50",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "YOURAJKHARADIYA786",
+        "remark": "UPLOADED LAST EXAM MARKS SHEET AND FEES RECEIPT."
+      },
+      {
+        "date": "10/04/2026 16:46:03",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJSK202033011154",
+        "remark": "पोर्टल पर अंतिम उत्तीर्ण परीक्षा का विवरण सही भरे"
+      },
+      {
+        "date": "10/04/2026 11:59:14",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "AKCOLLEGEHM",
+        "remark": "OK"
+      },
+      {
+        "date": "29/03/2026 18:00:42",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "YOURAJKHARADIYA786",
+        "remark": "DONE"
+      },
+      {
+        "date": "23/02/2026 12:23:41",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJSK202033011154",
+        "remark": "विद्यार्थी द्वारा X अंकतालिका अपलोड नहीं की गई है"
+      },
+      {
+        "date": "18/02/2026 14:37:34",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "AKCOLLEGEHM",
+        "remark": "OK"
+      },
+      {
+        "date": "04/11/2025 08:50:29",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "YOURAJKHARADIYA786",
+        "remark": "DONE"
+      },
+      {
+        "date": "28/10/2025 10:20:16",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "विद्यार्थी & संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई है (हस्‍ताक्षर ओरिजिनल नहीं है),विद्यार्थी द्वारा X अंकतालिका अपलोड नहीं की गई है"
+      },
+      {
+        "date": "23/09/2025 13:44:36",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "AKCOLLEGEHM",
+        "remark": "DONE"
+      },
+      {
+        "date": "15/07/2025 20:37:43",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "YOURAJKHARADIYA786",
+        "remark": "DONE"
+      },
+      {
+        "date": "10/05/2025 13:17:59",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "विद्यार्थी द्वारा गत वर्ष की अंकतालिका ओरिजिनल अपलोड नहीं की गई है-ओरिजिनल अंकतालिका उपलब्ध नहीं हो तो संस्थान द्वारा प्रमाणित अंकतालिका अपलोड करे"
+      },
+      {
+        "date": "04/05/2025 13:21:00",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "AKCOLLEGEHM",
+        "remark": "OK"
+      },
+      {
+        "date": "04/05/2025 13:17:42",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "AKCOLLEGEHM",
+        "remark": "OK"
+      },
+      {
+        "date": "14/01/2025 20:25:54",
+        "status": "PENDING WITH INSTITUTE/ SCHOOL",
+        "by": "YOURAJKHARADIYA786",
+        "remark": ""
+      },
+      {
+        "date": "",
+        "status": "",
+        "by": "NSP",
+        "remark": ""
+      }
+    ],
+    "form_extracted": true,
+    "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
+  },
+  {
+    "id": 1797927988573,
+    "sr_no": 21,
+    "academic_year": "2024-25",
+    "submit_date": "21-12-2026 10:26:14 AM",
+    "student_name": "HEMANT KUMAR",
+    "father_name": "SUGNA RAM",
+    "mother_name": "KAMLA DEVI",
+    "dob": "09/05/2005",
+    "mobile_number": "8306410354",
+    "email": "HKH05677@GMAIL.COM",
+    "application_id": "SCHOLARSHIP/2024-25/6639138 (YEAR 2)",
+    "year_of_study": "YEAR 2",
+    "course": "BHM",
+    "caste_category": "SC",
+    "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
+    "current_status": "OBJECTION BY VERIFIER-SJE",
+    "attendance_count": 2,
+    "pending_days": 1,
+    "objection_details": "ऑनलाईन पोर्टल पर खाता संख्या व अपलोड बैंक पास बुक में खाता संख्या अलग अलग है,विद्यार्थी द्वारा पोर्टल पर अपलोड मूल निवास प्रमाण-पत्र UPLOAD नहीं है- नवीन बनवाकर अपडेट करावे,विद्यार्थी द्वारा अपलोड की गई अंकतालिका गत वर्ष की नहीं है-II SEMESTER KI BHI UPLOAD KARE",
+    "bank_name": "PUNJAB NATIONAL BANK",
+    "bank_acc": "3025000100128154",
+    "ifsc": "PUNB0302500",
+    "jan_aadhar": "XXXXPJT",
+    "aadhaar": "XXXX-XXXX-7433",
+    "district": "SIKAR",
+    "tehsil": "LACHHMANGARH",
+    "admission_date": "14/10/2024",
+    "fee_amount": "70000.00",
+    "fee_receipt_amount": "70000.00",
+    "audit_trail": [
+      {
+        "date": "21/12/2026 10:26:14",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "ऑनलाईन पोर्टल पर खाता संख्या व अपलोड बैंक पास बुक में खाता संख्या अलग अलग है,विद्यार्थी द्वारा पोर्टल पर अपलोड मूल निवास प्रमाण-पत्र UPLOAD नहीं है- नवीन बनवाकर अपडेट करावे,विद्यार्थी द्वारा अपलोड की गई अंकतालिका गत वर्ष की नहीं है-II SEMESTER KI BHI UPLOAD KARE"
+      },
+      {
+        "date": "20/12/2026 13:06:39",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "HK.332029",
+        "remark": "UPDATE BANK DETAIL AND APPROVED"
+      },
+      {
+        "date": "04/11/2025 18:21:46",
+        "status": "INCORRECT ACCOUNT NUMBER OR IFSCCODE",
+        "by": "SYSTEM HQ",
+        "remark": "As per Decision on file f9(4)Sch./Tech.Problem/Sjed/2024-06259-6419644, Para No 122"
+      },
+      {
+        "date": "02/11/2025 17:13:39",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "AKCOLLEGEHM",
+        "remark": "OK"
+      },
+      {
+        "date": "27/09/2025 12:24:15",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "HK.332029",
+        "remark": "DONE"
+      },
+      {
+        "date": "30/07/2025 11:11:29",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "विद्यार्थी & संस्थान द्वारा शुल्क की कॉलेज से प्रमाणित रसीद अपलोड नहीं की गई है ,UPLOAD CLEAR PDF OF BANK PASSBOOK विद्यार्थी द्वारा गत वर्ष की अंकतालिका ओरिजिनल अपलोड नहीं की गई है-ओरिजिनल अंकतालिका प्राप्त नहीं हुई हो तो"
+      },
+      {
+        "date": "17/06/2025 12:39:45",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "AKCOLLEGEHM",
+        "remark": "OK"
+      },
+      {
+        "date": "26/01/2025 16:36:07",
+        "status": "PENDING WITH INSTITUTE/ SCHOOL",
+        "by": "HK.332029",
+        "remark": ""
+      },
+      {
+        "date": "",
+        "status": "",
+        "by": "NSP",
+        "remark": ""
+      }
+    ],
+    "form_extracted": true,
+    "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
+  },
+  {
+    "id": 1797927994077,
+    "sr_no": 22,
+    "academic_year": "2024-25",
+    "submit_date": "21-12-2026 10:28:05 AM",
+    "student_name": "POOJA KUMARI MAHARDA",
+    "father_name": "SHRAWAN KUMAR",
+    "mother_name": "SUSHILA DEVI",
+    "dob": "31/01/2008",
+    "mobile_number": "7688904964",
+    "email": "P73336173@GMAIL.COM",
+    "application_id": "SCHOLARSHIP/2024-25/6878119 (YEAR 1)",
+    "year_of_study": "YEAR 1",
+    "course": "BHM",
+    "caste_category": "SC",
+    "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
+    "current_status": "PENDING WITH DLO-SJE",
+    "attendance_count": 1,
+    "pending_days": 1,
+    "objection_details": "FEES",
+    "bank_name": "BANK OF BARODA",
+    "bank_acc": "56510100003680",
+    "ifsc": "BARB0PALRIX",
+    "jan_aadhar": "XXXXIMO",
+    "aadhaar": "XXXX-XXXX-0657",
+    "district": "SIKAR",
+    "tehsil": "LACHHMANGARH",
+    "admission_date": "10/10/2024",
+    "fee_amount": "70000.00",
+    "fee_receipt_amount": "70000.00",
+    "audit_trail": [
+      {
+        "date": "21/12/2026 10:28:05",
+        "status": "DOMICILE AND CASTE CERTIFICATES HAVE BEEN VERIFIED BY THE VERIFIER",
+        "by": "RJJP201319012851",
+        "remark": ""
+      },
+      {
+        "date": "21/12/2026 10:28:05",
+        "status": "PENDING WITH DLO-SJE",
+        "by": "RJJP201319012851",
+        "remark": "OK"
+      },
+      {
+        "date": "18/12/2026 17:50:19",
+        "status": "DOMICILE AND CASTE CERTIFICATES HAVE BEEN VERIFIED BY THE INSTITUTE",
+        "by": "ANSH94149",
+        "remark": "ok"
+      },
+      {
+        "date": "18/12/2026 17:50:19",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "OK"
+      },
+      {
+        "date": "18/12/2026 17:48:51",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "POOJA94149",
+        "remark": "OBJECTION CLEAR"
+      },
+      {
+        "date": "18/12/2026 17:43:15",
+        "status": "OBJECTION BY INSTITUTE/ SCHOOL",
+        "by": "ANSH94149",
+        "remark": "FEES"
+      },
+      {
+        "date": "18/12/2026 17:33:52",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "POOJA94149",
+        "remark": "OBJECTIN CLEAR"
+      },
+      {
+        "date": "20/02/2026 21:58:41",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJSK202033011154",
+        "remark": "विद्यार्थी द्वारा पोर्टल पर अपलोड मूल निवास ,जाति प्रमाण-पत्र AUTOVERIFIED/UPLOAD नहीं है- नवीन बनवाकर अपडेट करावे विद्यार्थी & संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई विद्यार्थी एवं संस्थान द्वारा अपलोड फीस रसीद का मिलान नहीं हो रहा है।"
+      },
+      {
+        "date": "18/02/2026 12:41:07",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "AKCOLLEGEHM",
+        "remark": "DONE"
+      },
+      {
+        "date": "04/10/2025 11:19:52",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "POOJA94149",
+        "remark": "DONE"
+      },
+      {
+        "date": "19/06/2025 13:26:49",
+        "status": "OBJECTION BY INSTITUTE/ SCHOOL",
+        "by": "AKCOLLEGEHM",
+        "remark": "FEES RASHID"
+      },
+      {
+        "date": "26/03/2025 13:53:25",
+        "status": "PENDING WITH INSTITUTE/ SCHOOL",
+        "by": "POOJA94149",
+        "remark": ""
+      },
+      {
+        "date": "",
+        "status": "",
+        "by": "NSP",
+        "remark": ""
+      }
+    ],
+    "form_extracted": true,
+    "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
+  },
+  {
+    "id": 1797927998814,
+    "sr_no": 23,
+    "academic_year": "2024-25",
+    "submit_date": "21-12-2026 17:10:59 PM",
+    "student_name": "VIKASH",
+    "father_name": "TILOKA RAM",
+    "mother_name": "MOHANI DEVI",
+    "dob": "05/05/2005",
+    "mobile_number": "6367449604",
+    "email": "VV9478654@GMAIL.COM",
+    "application_id": "SCHOLARSHIP/2024-25/6587518 (YEAR 2)",
+    "year_of_study": "YEAR 2",
+    "course": "BHM",
+    "caste_category": "SC",
+    "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
+    "current_status": "PENDING WITH DLO-SJE",
+    "attendance_count": 2,
+    "pending_days": 1,
+    "objection_details": "विद्यार्थी द्वारा बैंक पासबुक (ORGINAL) अपलोड नहीं की गई है,विद्यार्थी एवं संस्थान द्वारा अपलोड गई फीस की रसीद अपूर्ण है",
+    "bank_name": "YES BANK",
+    "bank_acc": "066551400014953",
+    "ifsc": "YESB0000665",
+    "jan_aadhar": "XXXXGHP",
+    "aadhaar": "XXXX-XXXX-0183",
+    "district": "CHURU",
+    "tehsil": "RATANGARH",
+    "admission_date": "10/10/2024",
+    "fee_amount": "70000.00",
+    "fee_receipt_amount": "70000.00",
+    "audit_trail": [
+      {
+        "date": "21/12/2026 17:10:59",
+        "status": "PENDING WITH DLO-SJE",
+        "by": "RJJP201319012851",
+        "remark": "OK"
+      },
+      {
+        "date": "21/12/2026 16:49:44",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "SIR SAB DONE HA SAB"
+      },
+      {
+        "date": "21/12/2026 16:16:08",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "VV9478654",
+        "remark": "OK"
+      },
+      {
+        "date": "25/08/2026 11:57:12",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "विद्यार्थी द्वारा बैंक पासबुक (ORGINAL) अपलोड नहीं की गई है,विद्यार्थी एवं संस्थान द्वारा अपलोड गई फीस की रसीद अपूर्ण है"
+      },
+      {
+        "date": "23/08/2026 12:09:54",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "OK"
+      },
+      {
+        "date": "10/08/2026 14:42:27",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "VV9478654",
+        "remark": "DONE"
+      },
+      {
+        "date": "30/05/2026 14:45:09",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "विद्यार्थी द्वारा बैंक पासबुक (ORGINAL) अपलोड नहीं की गई है,विद्यार्थी एवं संस्थान द्वारा अपलोड रसीद अलग-अलग है।"
+      },
+      {
+        "date": "29/05/2026 17:39:01",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "STUDENT IS SAYING CORRECT THAT HE HAS DONE DBT AND THIS IS HIS MAIN ACCOUNT WE HAVE VARIFIED IT"
+      },
+      {
+        "date": "29/05/2026 17:35:41",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "VV9478654",
+        "remark": "I HAVE UPLODED PASSBOOK OF RAJASTHAN KSHETRIYA GRAMIN BANK AND HAVE DONE DBT OF IT ALSO BECAUSE MY YES BANK ACCOUNT HAS BEEN CLOSED AND I AM NOT ABLE TO UPDATE IT ON THE SJE POTRTAL BUT THIS IS MY MAIN BANK ACCOUNT NOW"
+      },
+      {
+        "date": "29/05/2026 17:26:56",
+        "status": "OBJECTION BY INSTITUTE/ SCHOOL",
+        "by": "ANSH94149",
+        "remark": "PASS BOOK NOT VALID"
+      },
+      {
+        "date": "29/05/2026 17:23:39",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "VV9478654",
+        "remark": "OK"
+      },
+      {
+        "date": "11/05/2026 11:28:50",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "विद्यार्थी द्वारा बैंक पासबुक (ORGINAL) अपलोड नहीं की गई है,विद्यार्थी द्वारा पोर्टल पर अपलोड मूल निवास प्रमाण-पत्र AUTOVERIFIED/UPLOAD नहीं है- नवीन बनवाकर अपडेट करावे,विद्यार्थी & संस्थान द्वारा शुल्क की संस्था प्रधान से प्रमाणित रसीद अपलोड नहीं की गई है"
+      },
+      {
+        "date": "11/05/2026 00:27:26",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "ANSH94149",
+        "remark": "DONE"
+      },
+      {
+        "date": "17/04/2026 11:57:45",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "VV9478654",
+        "remark": "DONE"
+      },
+      {
+        "date": "23/02/2026 12:27:40",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJSK202033011154",
+        "remark": "विद्यार्थी द्वारा बैंक पासबुक (ORGINAL) अपलोड नहीं की गई है,विद्यार्थी द्वारा पोर्टल पर अपलोड मूल निवास प्रमाण-पत्र AUTOVERIFIED/UPLOAD नहीं है- नवीन बनवाकर अपडेट करावे"
+      },
+      {
+        "date": "18/02/2026 14:26:15",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "AKCOLLEGEHM",
+        "remark": "OK"
+      },
+      {
+        "date": "28/10/2025 13:13:42",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "VV9478654",
+        "remark": "DONE"
+      },
+      {
+        "date": "28/10/2025 13:04:15",
+        "status": "OBJECTION BY INSTITUTE/ SCHOOL",
+        "by": "AKCOLLEGEHM",
+        "remark": "PASSSBOOK"
+      },
+      {
+        "date": "28/10/2025 12:59:59",
+        "status": "OBJECTION CLARIFIED BY STUDENT",
+        "by": "VV9478654",
+        "remark": "DONE"
+      },
+      {
+        "date": "29/07/2025 17:53:47",
+        "status": "OBJECTION BY VERIFIER-SJE",
+        "by": "RJJP201319012851",
+        "remark": "विद्यार्थी द्वारा अंकतालिका ओरिजिनल अपलोड नहीं की गई है,विद्यार्थी & संस्थान द्वारा शुल्क की कॉलेज से प्रमाणित रसीद अपलोड नहीं की गई है ,विद्यार्थी द्वारा बैंक पासबुक (ORGINAL) अपलोड नहीं की गई है"
+      },
+      {
+        "date": "17/06/2025 12:05:39",
+        "status": "PENDING WITH VERIFIER-SJE/ DEO/ DSEO",
+        "by": "AKCOLLEGEHM",
+        "remark": "OK"
+      },
+      {
+        "date": "18/01/2025 20:51:50",
+        "status": "PENDING WITH INSTITUTE/ SCHOOL",
+        "by": "VV9478654",
         "remark": ""
       },
       {
