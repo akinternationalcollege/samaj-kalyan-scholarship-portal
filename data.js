@@ -1,6 +1,47 @@
-window.DEFAULT_DATA_VERSION = "2026-12-18T12:47:15.519Z|115";
-window.DEFAULT_DATA_UPDATED_AT = "2026-12-18T12:47:15.519Z";
+window.DEFAULT_DATA_VERSION = "2026-12-22T08:22:06.757Z|116";
+window.DEFAULT_DATA_UPDATED_AT = "2026-12-22T08:22:06.757Z";
 window.DEFAULT_SCHOLARSHIP_DATA = [
+  {
+    "id": 1797927719794,
+    "sr_no": 1,
+    "academic_year": "2026-27",
+    "submit_date": "22-12-2026 13:27:58 PM",
+    "student_name": "POOJA KUMARI MAHARDA",
+    "father_name": "SHRAWAN KUMAR",
+    "mother_name": "SUSHILA DEVI",
+    "dob": "31/01/2008",
+    "mobile_number": "7688904964",
+    "email": "P73336173@GMAIL.COM",
+    "application_id": "SCHOLARSHIP/2026-27/7588680 (YEAR 3)",
+    "year_of_study": "YEAR 3",
+    "course": "BHM",
+    "caste_category": "SC",
+    "scheme_name": "SCHEME OF POST METRIC SCHOLARSHIP FOR THE SCHEDULE CASTE",
+    "current_status": "PENDING WITH INSTITUTE/ SCHOOL",
+    "attendance_count": 0,
+    "pending_days": 0,
+    "objection_details": "Pending Verification",
+    "bank_name": "BANK OF BARODA",
+    "bank_acc": "56510100003680",
+    "ifsc": "BARB0PALRIX",
+    "jan_aadhar": "XXXXIMO",
+    "aadhaar": "XXXX-XXXX-0657",
+    "district": "SIKAR",
+    "tehsil": "LACHHMANGARH",
+    "admission_date": "14/10/2026",
+    "fee_amount": "70000.00",
+    "fee_receipt_amount": "70000.00",
+    "audit_trail": [
+      {
+        "date": "22/12/2026 13:27:59",
+        "status": "PENDING WITH INSTITUTE/ SCHOOL",
+        "by": "POOJA94149",
+        "remark": ""
+      }
+    ],
+    "form_extracted": true,
+    "institute": "A K INTERNATIONAL COLLEGE OF HOTEL MANAGEMENT, LAXMANGARH (SIKAR)"
+  },
   {
     "id": 1797597933826,
     "sr_no": 1,
